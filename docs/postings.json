@@ -1,5 +1,55 @@
 [
  {
+  "b": "cj",
+  "id": "cj:J20261103040609",
+  "company": "CJ ENM",
+  "title": "[CJ ENM] Security Engineer (취약점 진단·모의해킹·AI 보안)",
+  "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/bestDetail.fo?direct=N&zz_jo_num=J20261103040609",
+  "start_at": "2026-11-30T15:00",
+  "end_at": null,
+  "career_type": "경력",
+  "employment_type": "정규",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-11-30T15:00",
+  "via": ""
+ },
+ {
+  "b": "naver",
+  "id": "naver:30005770",
+  "company": "네이버",
+  "title": "[NAVER] AI 콘텐츠 제작 및 기획 (계약)",
+  "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005770&lang=ko",
+  "start_at": "2026-11-30T17:30",
+  "end_at": "2026-12-09T10:00",
+  "career_type": "경력",
+  "employment_type": "계약",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "경기도",
+    "sigungu": "성남시"
+   }
+  ],
+  "posted": "2026-11-30T17:30",
+  "via": ""
+ },
+ {
   "b": "kt",
   "id": "kt:270968",
   "company": "kt nasmedia",
@@ -562,7 +612,7 @@
   "company": "신한카드",
   "title": "[신한카드] 발급실-공카드, 카드 봉입 분류",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55646900",
-  "start_at": "2026-11-24T00:00",
+  "start_at": "2026-11-23T00:00",
   "end_at": "2026-11-26T23:59",
   "career_type": "신입/경력",
   "employment_type": "계약직",
@@ -578,7 +628,7 @@
     "sigungu": "동작구"
    }
   ],
-  "posted": "2026-11-24T00:00",
+  "posted": "2026-11-23T00:00",
   "via": "사람인"
  },
  {
@@ -591,8 +641,8 @@
   "end_at": null,
   "career_type": "경력",
   "employment_type": null,
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "card"
   ],
@@ -662,7 +712,7 @@
   "company": "하나카드",
   "title": "2026 하나카드 애플리케이션 아키텍트 경력직 채용",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55342364",
-  "start_at": "2026-10-21T00:00",
+  "start_at": "2026-10-20T00:00",
   "end_at": null,
   "career_type": "경력",
   "employment_type": "정규직",
@@ -678,7 +728,7 @@
     "sigungu": "서해구"
    }
   ],
-  "posted": "2026-10-21T00:00",
+  "posted": "2026-10-20T00:00",
   "via": "사람인"
  },
  {
@@ -2324,8 +2374,8 @@
   "end_at": "2026-11-30T17:05",
   "career_type": "경력",
   "employment_type": null,
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -2374,8 +2424,8 @@
   "end_at": "2026-11-30T17:05",
   "career_type": "경력",
   "employment_type": null,
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -2399,8 +2449,8 @@
   "end_at": "2026-11-30T17:05",
   "career_type": "경력",
   "employment_type": null,
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -2444,8 +2494,8 @@
   "end_at": "2026-11-30T14:00",
   "career_type": "경력",
   "employment_type": "일반채용",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -3994,67 +4044,6 @@
    }
   ],
   "posted": "2026-11-16T08:00",
-  "via": ""
- },
- {
-  "b": "samsung",
-  "id": "samsung:23492",
-  "company": "삼성화재",
-  "title": "경력사원 채용(AI, IT, 경영기획, 경영지원, 상품/계리, 언더라이팅, 손해사정, 방재연구)",
-  "url": "https://www.samsungcareers.com/hr/?no=23492",
-  "start_at": "2026-11-13T10:00",
-  "end_at": "2026-11-23T17:00",
-  "career_type": "경력",
-  "employment_type": null,
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": "서초구"
-   }
-  ],
-  "posted": "2026-11-13T10:00",
-  "via": ""
- },
- {
-  "b": "samsung",
-  "id": "samsung:23440",
-  "company": "삼성전자 DX부문",
-  "title": "경력사원 채용(Visual Display, Digital Appliances, 생산기술연구소, Global CS센터, Global EHS실, 한국총괄)",
-  "url": "https://www.samsungcareers.com/hr/?no=23440",
-  "start_at": "2026-11-11T09:00",
-  "end_at": "2026-11-23T17:00",
-  "career_type": "경력",
-  "employment_type": null,
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [
-   "[VD] 광고 서비스 데이터 엔지니어",
-   "[G-CS] 양산 공정·설비 검증 및 데이터 분석"
-  ],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": "강남구"
-   },
-   {
-    "sido": "경기도",
-    "sigungu": "수원시"
-   },
-   {
-    "sido": "경기도",
-    "sigungu": "광주시"
-   }
-  ],
-  "posted": "2026-11-11T09:00",
   "via": ""
  },
  {
