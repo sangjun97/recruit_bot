@@ -1,5 +1,52 @@
 [
  {
+  "b": "kt",
+  "id": "kt:274051",
+  "company": "kt nasmedia",
+  "title": "2026년 12월 kt nasmedia 채용 (채용 시 마감)",
+  "url": "https://recruit.kt.com/careers/274051",
+  "start_at": "2026-12-01T10:00",
+  "end_at": "2026-12-31T23:59",
+  "career_type": "신입/경력",
+  "employment_type": "일반채용",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [
+   "데이터분석-데이터 분석 및 컨설팅"
+  ],
+  "regions": [],
+  "posted": "2026-12-01T10:00",
+  "via": ""
+ },
+ {
+  "b": "sk",
+  "id": "sk:R262606",
+  "company": "SK온",
+  "title": "SK온 제조 AI / ML Ops Engineer 채용 (MLOps / DevOps)",
+  "url": "https://www.skcareers.com/Recruit/Detail/R262606",
+  "start_at": "2026-12-01T00:00",
+  "end_at": "2026-12-31T23:59",
+  "career_type": "경력",
+  "employment_type": "정규",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-12-01T00:00",
+  "via": ""
+ },
+ {
   "b": "cj",
   "id": "cj:J20261103040609",
   "company": "CJ ENM",
@@ -59,8 +106,8 @@
   "end_at": "2026-11-30T23:59",
   "career_type": "신입/경력",
   "employment_type": "일반채용",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -612,7 +659,7 @@
   "company": "신한카드",
   "title": "[신한카드] 발급실-공카드, 카드 봉입 분류",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55646900",
-  "start_at": "2026-11-23T00:00",
+  "start_at": "2026-11-24T00:00",
   "end_at": "2026-11-26T23:59",
   "career_type": "신입/경력",
   "employment_type": "계약직",
@@ -628,7 +675,7 @@
     "sigungu": "동작구"
    }
   ],
-  "posted": "2026-11-23T00:00",
+  "posted": "2026-11-24T00:00",
   "via": "사람인"
  },
  {
@@ -655,31 +702,6 @@
   ],
   "posted": "2026-11-22T19:31",
   "via": "잡코리아"
- },
- {
-  "b": "shinhancard",
-  "id": "saramin_shinhancard:55466891",
-  "company": "신한카드",
-  "title": "[신한카드] 발급실- 공카드,봉입 업무",
-  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55466891",
-  "start_at": "2026-11-03T00:00",
-  "end_at": "2026-11-23T23:59",
-  "career_type": "신입/경력",
-  "employment_type": "계약직",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "card"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": "동작구"
-   }
-  ],
-  "posted": "2026-11-03T00:00",
-  "via": "사람인"
  },
  {
   "b": "shinhancard",
@@ -712,7 +734,7 @@
   "company": "하나카드",
   "title": "2026 하나카드 애플리케이션 아키텍트 경력직 채용",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55342364",
-  "start_at": "2026-10-20T00:00",
+  "start_at": "2026-10-21T00:00",
   "end_at": null,
   "career_type": "경력",
   "employment_type": "정규직",
@@ -728,7 +750,7 @@
     "sigungu": "서해구"
    }
   ],
-  "posted": "2026-10-20T00:00",
+  "posted": "2026-10-21T00:00",
   "via": "사람인"
  },
  {
@@ -1841,8 +1863,8 @@
   "end_at": null,
   "career_type": null,
   "employment_type": null,
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -2728,8 +2750,8 @@
   "end_at": null,
   "career_type": "경력",
   "employment_type": "정규직",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -3138,8 +3160,8 @@
   "end_at": "2026-11-30T23:59",
   "career_type": null,
   "employment_type": null,
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -3705,8 +3727,8 @@
   "end_at": "2026-11-30T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -3734,8 +3756,8 @@
   "end_at": "2026-11-30T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -3971,8 +3993,8 @@
   "end_at": "2026-11-30T23:00",
   "career_type": "경력",
   "employment_type": "수시",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -4000,8 +4022,8 @@
   "end_at": "2026-11-30T23:59",
   "career_type": "경력",
   "employment_type": "경력",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "card"
   ],
@@ -4108,8 +4130,8 @@
   "end_at": "2026-11-30T23:00",
   "career_type": "경력",
   "employment_type": "수시",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
