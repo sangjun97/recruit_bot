@@ -1,5 +1,55 @@
 [
  {
+  "b": "krafton",
+  "id": "krafton:8931512002",
+  "company": "크래프톤",
+  "title": "[AI Frontier Div.] Senior Product Designer (10년 이상)",
+  "url": "https://job-boards.greenhouse.io/krafton/jobs/8931512002",
+  "start_at": "2026-12-01T23:34",
+  "end_at": null,
+  "career_type": "경력",
+  "employment_type": "계약",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-12-01T23:34",
+  "via": ""
+ },
+ {
+  "b": "krafton",
+  "id": "krafton:8862959002",
+  "company": "크래프톤",
+  "title": "[AI Transformation Dept.] AX Platform Engineer (7년 이상)",
+  "url": "https://job-boards.greenhouse.io/krafton/jobs/8862959002",
+  "start_at": "2026-12-02T00:26",
+  "end_at": null,
+  "career_type": "경력",
+  "employment_type": "정규",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-12-02T00:26",
+  "via": ""
+ },
+ {
   "b": "kt",
   "id": "kt:274051",
   "company": "kt nasmedia",
@@ -709,7 +759,7 @@
   "company": "신한카드",
   "title": "신한카드 외국인 고객 전담 신용카드 모집",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55234532",
-  "start_at": "2026-10-08T00:00",
+  "start_at": "2026-10-09T00:00",
   "end_at": "2026-12-07T23:59",
   "career_type": "신입/경력",
   "employment_type": "위촉직",
@@ -725,7 +775,7 @@
     "sigungu": "중구"
    }
   ],
-  "posted": "2026-10-08T00:00",
+  "posted": "2026-10-09T00:00",
   "via": "사람인"
  },
  {
@@ -980,31 +1030,6 @@
  },
  {
   "b": "krafton",
-  "id": "krafton:8125444002",
-  "company": "크래프톤",
-  "title": "[AI Research Div.] AI Companion Team Internship (2년 이상 / 인턴)",
-  "url": "https://job-boards.greenhouse.io/krafton/jobs/8125444002",
-  "start_at": "2025-08-20T10:34",
-  "end_at": null,
-  "career_type": "인턴",
-  "employment_type": "인턴",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": null
-   }
-  ],
-  "posted": "2025-08-20T10:34",
-  "via": ""
- },
- {
-  "b": "krafton",
   "id": "krafton:8883198002",
   "company": "크래프톤",
   "title": "[AI Research Div.] AI Infra Engineer Lead (8년 이상)",
@@ -1126,31 +1151,6 @@
    }
   ],
   "posted": "2026-01-06T17:54",
-  "via": ""
- },
- {
-  "b": "krafton",
-  "id": "krafton:8417764002",
-  "company": "크래프톤",
-  "title": "[AI Research Div.] Research Engineer - Vision Language Action Game Agent (2년 이상 / 인턴)",
-  "url": "https://job-boards.greenhouse.io/krafton/jobs/8417764002",
-  "start_at": "2026-02-11T11:35",
-  "end_at": null,
-  "career_type": "인턴",
-  "employment_type": "인턴",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": null
-   }
-  ],
-  "posted": "2026-02-11T11:35",
   "via": ""
  },
  {
@@ -1938,8 +1938,8 @@
   "end_at": null,
   "career_type": null,
   "employment_type": null,
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -2541,7 +2541,7 @@
  {
   "b": "shinsegae",
   "id": "shinsegae:5255",
-  "company": "신세계아이앤씨",
+  "company": "(주)신세계아이앤씨",
   "title": "[신세계아이앤씨] AI서비스개발 직무 인재모집(채용 시 마감)",
   "url": "https://job.shinsegae.com/rcrut/detail/5255",
   "start_at": "2026-08-10T00:00",
@@ -3677,8 +3677,8 @@
   "end_at": "2026-12-01T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -3702,8 +3702,8 @@
   "end_at": "2026-12-01T23:59",
   "career_type": "경력",
   "employment_type": "계약",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -3856,31 +3856,6 @@
    }
   ],
   "posted": "2026-11-11T00:00",
-  "via": ""
- },
- {
-  "b": "sk",
-  "id": "sk:R262159",
-  "company": "SK주식회사(AX)",
-  "title": "제조 에너지/화학 계열 AI/DT 및 시스템 담당자 영입 (울산 근무)",
-  "url": "https://www.skcareers.com/Recruit/Detail/R262159",
-  "start_at": "2026-10-06T00:00",
-  "end_at": "2026-11-24T23:59",
-  "career_type": "경력",
-  "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "울산광역시",
-    "sigungu": null
-   }
-  ],
-  "posted": "2026-10-06T00:00",
   "via": ""
  },
  {
