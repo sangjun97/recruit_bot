@@ -1,6 +1,81 @@
 [
  {
   "b": "krafton",
+  "id": "krafton:8934574002",
+  "company": "크래프톤",
+  "title": "2027 KRAFTON AI FELLOWSHIP PROGRAM",
+  "url": "https://job-boards.greenhouse.io/krafton/jobs/8934574002",
+  "start_at": "2026-11-24T22:02",
+  "end_at": null,
+  "career_type": null,
+  "employment_type": "인턴",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-11-24T22:02",
+  "via": ""
+ },
+ {
+  "b": "krafton",
+  "id": "krafton:8934573002",
+  "company": "크래프톤",
+  "title": "2027 크래프톤 AI FELLOWSHIP PROGRAM 모집",
+  "url": "https://job-boards.greenhouse.io/krafton/jobs/8934573002",
+  "start_at": "2026-11-24T18:51",
+  "end_at": null,
+  "career_type": null,
+  "employment_type": "인턴",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-11-24T18:51",
+  "via": ""
+ },
+ {
+  "b": "sk",
+  "id": "sk:R262579",
+  "company": "SK주식회사(AX)",
+  "title": "제조 AX 플랫폼 개발 및 구축 전문가 영입",
+  "url": "https://www.skcareers.com/Recruit/Detail/R262579",
+  "start_at": "2026-12-02T00:00",
+  "end_at": "2027-01-28T23:59",
+  "career_type": "경력",
+  "employment_type": "정규",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "경기도",
+    "sigungu": "성남시"
+   }
+  ],
+  "posted": "2026-12-02T00:00",
+  "via": ""
+ },
+ {
+  "b": "krafton",
   "id": "krafton:8931512002",
   "company": "크래프톤",
   "title": "[AI Frontier Div.] Senior Product Designer (10년 이상)",
@@ -988,8 +1063,8 @@
   "end_at": null,
   "career_type": "인턴",
   "employment_type": "인턴",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -2178,8 +2253,8 @@
   "end_at": "2026-12-02T15:00",
   "career_type": "경력",
   "employment_type": "정규/계약",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -3126,31 +3201,6 @@
   "via": ""
  },
  {
-  "b": "naver",
-  "id": "naver:30005685",
-  "company": "네이버클라우드",
-  "title": "[NAVER Cloud/한국에이아이컴퓨팅센터] 클라우드·AI 세일즈 담당자 (경력)",
-  "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005685&lang=ko",
-  "start_at": "2026-11-09T10:00",
-  "end_at": "2026-11-25T17:00",
-  "career_type": "경력",
-  "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": null
-   }
-  ],
-  "posted": "2026-11-09T10:00",
-  "via": ""
- },
- {
   "b": "autoever",
   "id": "autoever:245510",
   "company": "현대오토에버",
@@ -3176,12 +3226,12 @@
   "company": "현대오토에버",
   "title": "[SDx] Data Engineer - Robot Data Engineer",
   "url": "https://career.hyundai-autoever.com/ko/o/229073",
-  "start_at": "2026-11-04T10:29",
-  "end_at": "2026-11-26T23:59",
+  "start_at": "2026-12-02T10:24",
+  "end_at": "2026-12-28T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
+  "status": "접수중",
+  "open": true,
   "cats": [
    "ai"
   ],
@@ -3192,7 +3242,7 @@
     "sigungu": "강남구"
    }
   ],
-  "posted": "2026-11-04T10:29",
+  "posted": "2026-12-02T10:24",
   "via": ""
  },
  {
@@ -3201,12 +3251,12 @@
   "company": "현대오토에버",
   "title": "[Tech] AI Engineer - AI Agent 엔지니어",
   "url": "https://career.hyundai-autoever.com/ko/o/210269",
-  "start_at": "2026-11-04T10:26",
-  "end_at": "2026-11-26T23:59",
+  "start_at": "2026-12-02T10:19",
+  "end_at": "2026-12-28T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
+  "status": "접수중",
+  "open": true,
   "cats": [
    "ai"
   ],
@@ -3217,7 +3267,7 @@
     "sigungu": "강남구"
    }
   ],
-  "posted": "2026-11-04T10:26",
+  "posted": "2026-12-02T10:19",
   "via": ""
  },
  {
@@ -3226,12 +3276,12 @@
   "company": "현대오토에버",
   "title": "[Tech] AI Engineer - AI Researcher",
   "url": "https://career.hyundai-autoever.com/ko/o/210274",
-  "start_at": "2026-11-04T10:26",
-  "end_at": "2026-11-26T23:59",
+  "start_at": "2026-12-02T10:18",
+  "end_at": "2026-12-28T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
+  "status": "접수중",
+  "open": true,
   "cats": [
    "ai"
   ],
@@ -3242,7 +3292,7 @@
     "sigungu": "강남구"
    }
   ],
-  "posted": "2026-11-04T10:26",
+  "posted": "2026-12-02T10:18",
   "via": ""
  },
  {
@@ -3251,12 +3301,12 @@
   "company": "현대오토에버",
   "title": "[Tech] AI Engineer - LLM 엔지니어",
   "url": "https://career.hyundai-autoever.com/ko/o/210263",
-  "start_at": "2026-11-04T10:26",
-  "end_at": "2026-11-26T23:59",
+  "start_at": "2026-12-02T10:21",
+  "end_at": "2026-12-28T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
+  "status": "접수중",
+  "open": true,
   "cats": [
    "ai"
   ],
@@ -3267,7 +3317,7 @@
     "sigungu": "강남구"
    }
   ],
-  "posted": "2026-11-04T10:26",
+  "posted": "2026-12-02T10:21",
   "via": ""
  },
  {
@@ -3276,12 +3326,12 @@
   "company": "현대오토에버",
   "title": "[Tech] AI Engineer - Physical AI Engineer",
   "url": "https://career.hyundai-autoever.com/ko/o/229348",
-  "start_at": "2026-11-04T13:33",
-  "end_at": "2026-11-26T23:59",
+  "start_at": "2026-12-02T10:24",
+  "end_at": "2026-12-28T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
+  "status": "접수중",
+  "open": true,
   "cats": [
    "ai"
   ],
@@ -3292,7 +3342,7 @@
     "sigungu": "강남구"
    }
   ],
-  "posted": "2026-11-04T13:33",
+  "posted": "2026-12-02T10:24",
   "via": ""
  },
  {
@@ -3301,12 +3351,12 @@
   "company": "현대오토에버",
   "title": "[Tech] RX 기술 리더(팀장)",
   "url": "https://career.hyundai-autoever.com/ko/o/233221",
-  "start_at": "2026-11-04T10:29",
-  "end_at": "2026-11-26T23:59",
+  "start_at": "2026-12-02T10:25",
+  "end_at": "2026-12-28T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
+  "status": "접수중",
+  "open": true,
   "cats": [
    "ai"
   ],
@@ -3319,7 +3369,7 @@
     "sigungu": "강남구"
    }
   ],
-  "posted": "2026-11-04T10:29",
+  "posted": "2026-12-02T10:25",
   "via": ""
  },
  {
@@ -3328,12 +3378,12 @@
   "company": "현대오토에버",
   "title": "[Tech] Solution Architect - AI플랫폼 연구개발 아키텍트",
   "url": "https://career.hyundai-autoever.com/ko/o/243073",
-  "start_at": "2026-11-03T14:08",
-  "end_at": "2026-11-26T23:59",
+  "start_at": "2026-12-02T10:23",
+  "end_at": "2026-12-28T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
+  "status": "접수중",
+  "open": true,
   "cats": [
    "ai"
   ],
@@ -3344,7 +3394,7 @@
     "sigungu": "강남구"
    }
   ],
-  "posted": "2026-11-03T14:08",
+  "posted": "2026-12-02T10:23",
   "via": ""
  },
  {
@@ -3809,81 +3859,6 @@
   "via": ""
  },
  {
-  "b": "sk",
-  "id": "sk:R262476",
-  "company": "SK바이오팜",
-  "title": "AI Platform Operation 구성원 영입",
-  "url": "https://www.skcareers.com/Recruit/Detail/R262476",
-  "start_at": "2026-11-11T00:00",
-  "end_at": "2026-11-25T23:59",
-  "career_type": "경력",
-  "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "경기도",
-    "sigungu": "성남시"
-   }
-  ],
-  "posted": "2026-11-11T00:00",
-  "via": ""
- },
- {
-  "b": "sk",
-  "id": "sk:R262456",
-  "company": "SK온",
-  "title": "SK온 AI 인프라 구축 및 운영 담당자 채용",
-  "url": "https://www.skcareers.com/Recruit/Detail/R262456",
-  "start_at": "2026-11-11T00:00",
-  "end_at": "2026-11-25T23:59",
-  "career_type": "경력",
-  "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": null
-   }
-  ],
-  "posted": "2026-11-11T00:00",
-  "via": ""
- },
- {
-  "b": "wooricard",
-  "id": "wooricard:244674",
-  "company": "우리카드",
-  "title": "정보보안 경력직 채용",
-  "url": "https://wooricard.career.greetinghr.com/ko/o/244674",
-  "start_at": "2026-11-13T13:38",
-  "end_at": "2026-11-25T23:59",
-  "career_type": "경력",
-  "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "card"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": "종로구"
-   }
-  ],
-  "posted": "2026-11-13T13:38",
-  "via": ""
- },
- {
   "b": "kbcard",
   "id": "kbcard:RC20261103038715",
   "company": "KB국민카드",
@@ -3893,8 +3868,8 @@
   "end_at": "2026-12-02T23:59",
   "career_type": "경력",
   "employment_type": "계약직",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "card"
   ],
@@ -3918,8 +3893,8 @@
   "end_at": "2026-12-02T23:59",
   "career_type": "경력",
   "employment_type": "계약직",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "card"
   ],
@@ -3943,8 +3918,8 @@
   "end_at": "2026-12-02T23:59",
   "career_type": "무관",
   "employment_type": "계약직",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "card"
   ],
@@ -4172,6 +4147,33 @@
    }
   ],
   "posted": "2026-11-23T09:00",
+  "via": ""
+ },
+ {
+  "b": "lguplus",
+  "id": "lg:1001511",
+  "company": "LG유플러스",
+  "title": "[정보보안센터] 개인정보정책팀 Manager 경력채용",
+  "url": "https://careers.lg.com/apply/detail?id=1001511",
+  "start_at": "2026-12-02T09:00",
+  "end_at": "2026-12-20T23:00",
+  "career_type": "경력",
+  "employment_type": "수시",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [
+   "AI 개인정보 거버넌스 수립 및 운영"
+  ],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": "강서구"
+   }
+  ],
+  "posted": "2026-12-02T09:00",
   "via": ""
  }
 ]
