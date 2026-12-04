@@ -1,5 +1,123 @@
 [
  {
+  "b": "cj",
+  "id": "cj:J20261204041153",
+  "company": "CJ제일제당",
+  "title": "AX Solution & Process Innovation Expert 경력 채용",
+  "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/bestDetail.fo?direct=N&zz_jo_num=J20261204041153",
+  "start_at": "2026-12-04T15:00",
+  "end_at": null,
+  "career_type": "경력",
+  "employment_type": "정규",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-12-04T15:00",
+  "via": ""
+ },
+ {
+  "b": "coupang",
+  "id": "coupang:8428590",
+  "company": "쿠팡",
+  "title": "[쿠팡로지스틱스서비스] 밀크런 운송 관리 및 데이터 분석 담당자 모집",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8428590",
+  "start_at": "2026-12-04T09:32",
+  "end_at": null,
+  "career_type": null,
+  "employment_type": null,
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-12-04T09:32",
+  "via": ""
+ },
+ {
+  "b": "naver",
+  "id": "naver:30005787",
+  "company": "네이버웹툰",
+  "title": "[네이버웹툰] 웹툰 제작 오퍼레이터 (퀄리티업·컬러링) (계약직)",
+  "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005787&lang=ko",
+  "start_at": "2026-12-04T10:00",
+  "end_at": "2026-12-27T23:59",
+  "career_type": "무관",
+  "employment_type": "계약",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [
+   "AI/ML",
+   "AI/ML·Data Engineering·Data Science (네이버 직무 분류)"
+  ],
+  "regions": [
+   {
+    "sido": "경기도",
+    "sigungu": "성남시"
+   }
+  ],
+  "posted": "2026-12-04T10:00",
+  "via": ""
+ },
+ {
+  "b": "autoever",
+  "id": "autoever:245495",
+  "company": "현대오토에버",
+  "title": "[HMG AI 팩토리] GPUaaS 기술 관리",
+  "url": "https://career.hyundai-autoever.com/ko/o/245495",
+  "start_at": "2026-12-02T14:01",
+  "end_at": null,
+  "career_type": "경력",
+  "employment_type": "정규",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [],
+  "posted": "2026-12-02T14:01",
+  "via": ""
+ },
+ {
+  "b": "nhcard",
+  "id": "nhcard:91552",
+  "company": "NH농협카드",
+  "title": "NH농협은행 NH카드분사(카드디지털회원관리점 외 1팀) 일반계약직직원 채용",
+  "url": "https://with.nonghyup.com/jbnf/jbnfDtl.do?jbnfSqno=91552",
+  "start_at": "2026-12-03T00:00",
+  "end_at": "2026-12-09T23:59",
+  "career_type": null,
+  "employment_type": "일반계약직",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "card"
+  ],
+  "roles": [],
+  "regions": [],
+  "posted": "2026-12-03T00:00",
+  "via": ""
+ },
+ {
   "b": "hd",
   "id": "hd:273884",
   "company": "HD한국조선해양",
@@ -645,31 +763,6 @@
   "via": ""
  },
  {
-  "b": "krafton",
-  "id": "krafton:8950930002",
-  "company": "크래프톤",
-  "title": "[AI Frontier Div.] ML Engineer - Vertical Model (2년 이상)",
-  "url": "https://job-boards.greenhouse.io/krafton/jobs/8950930002",
-  "start_at": "2026-11-24T17:54",
-  "end_at": null,
-  "career_type": "경력",
-  "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": null
-   }
-  ],
-  "posted": "2026-11-24T17:54",
-  "via": ""
- },
- {
   "b": "sk",
   "id": "sk:R262569",
   "company": "SK주식회사(AX)",
@@ -859,7 +952,7 @@
   "company": "신한카드",
   "title": "신한카드 외국인 고객 전담 신용카드 모집",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55234532",
-  "start_at": "2026-10-09T00:00",
+  "start_at": "2026-10-08T00:00",
   "end_at": "2026-12-07T23:59",
   "career_type": "신입/경력",
   "employment_type": "위촉직",
@@ -875,7 +968,7 @@
     "sigungu": "중구"
    }
   ],
-  "posted": "2026-10-09T00:00",
+  "posted": "2026-10-08T00:00",
   "via": "사람인"
  },
  {
@@ -884,7 +977,7 @@
   "company": "하나카드",
   "title": "2026 하나카드 애플리케이션 아키텍트 경력직 채용",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55342364",
-  "start_at": "2026-10-21T00:00",
+  "start_at": "2026-10-20T00:00",
   "end_at": null,
   "career_type": "경력",
   "employment_type": "정규직",
@@ -900,7 +993,7 @@
     "sigungu": "서해구"
    }
   ],
-  "posted": "2026-10-21T00:00",
+  "posted": "2026-10-20T00:00",
   "via": "사람인"
  },
  {
@@ -926,56 +1019,6 @@
    }
   ],
   "posted": "2026-11-06T15:11",
-  "via": ""
- },
- {
-  "b": "krafton",
-  "id": "krafton:8883195002",
-  "company": "크래프톤",
-  "title": "[AI Frontier Div.] AI Inference Platform & Operations Engineer (5년 이상)",
-  "url": "https://job-boards.greenhouse.io/krafton/jobs/8883195002",
-  "start_at": "2026-10-21T20:53",
-  "end_at": null,
-  "career_type": "경력",
-  "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": null
-   }
-  ],
-  "posted": "2026-10-21T20:53",
-  "via": ""
- },
- {
-  "b": "krafton",
-  "id": "krafton:8835112002",
-  "company": "크래프톤",
-  "title": "[AI Frontier Div.] AI Inference Platform & Operations Lead (10년 이상)",
-  "url": "https://job-boards.greenhouse.io/krafton/jobs/8835112002",
-  "start_at": "2026-11-02T18:54",
-  "end_at": null,
-  "career_type": "경력",
-  "employment_type": "계약",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": null
-   }
-  ],
-  "posted": "2026-11-02T18:54",
   "via": ""
  },
  {
@@ -1755,31 +1798,6 @@
  },
  {
   "b": "coupang",
-  "id": "coupang:8188042",
-  "company": "쿠팡",
-  "title": "Staff, Security Data Platform Engineer",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8188042",
-  "start_at": "2026-09-09T21:52",
-  "end_at": null,
-  "career_type": "경력",
-  "employment_type": null,
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": null
-   }
-  ],
-  "posted": "2026-09-09T21:52",
-  "via": ""
- },
- {
-  "b": "coupang",
   "id": "coupang:8012236",
   "company": "쿠팡",
   "title": "Staff~Sr. Staff, Machine Learning Engineer (Ads Engineering)",
@@ -1926,6 +1944,31 @@
    }
   ],
   "posted": "2026-10-09T10:55",
+  "via": ""
+ },
+ {
+  "b": "coupang",
+  "id": "coupang:8382219",
+  "company": "쿠팡",
+  "title": "[쿠팡] Senior Program Manager (Business Operations & Data Analytics_계약직)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8382219",
+  "start_at": "2026-11-12T15:19",
+  "end_at": null,
+  "career_type": "경력",
+  "employment_type": null,
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-11-12T15:19",
   "via": ""
  },
  {
@@ -2101,56 +2144,6 @@
    }
   ],
   "posted": "2026-11-05T14:59",
-  "via": ""
- },
- {
-  "b": "coupang",
-  "id": "coupang:8382219",
-  "company": "쿠팡",
-  "title": "[쿠팡] 패션 이커머스 Senior, Program Manager (사업운영·데이터분석_계약직)",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8382219",
-  "start_at": "2026-11-12T15:19",
-  "end_at": null,
-  "career_type": "경력",
-  "employment_type": null,
-  "status": "접수중",
-  "open": true,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": null
-   }
-  ],
-  "posted": "2026-11-12T15:19",
-  "via": ""
- },
- {
-  "b": "coupang",
-  "id": "coupang:8316768",
-  "company": "쿠팡",
-  "title": "[쿠팡로지스틱스서비스] 물류 데이터 분석 담당자 (신입 가능)",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8316768",
-  "start_at": "2026-10-23T13:05",
-  "end_at": null,
-  "career_type": "신입/경력",
-  "employment_type": null,
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": null
-   }
-  ],
-  "posted": "2026-10-23T13:05",
   "via": ""
  },
  {
