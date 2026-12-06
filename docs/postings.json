@@ -636,8 +636,8 @@
   "end_at": "2026-12-06T23:59",
   "career_type": "신입",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -661,8 +661,8 @@
   "end_at": "2026-12-06T23:59",
   "career_type": "신입",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -947,37 +947,12 @@
   "via": ""
  },
  {
-  "b": "hanacard",
-  "id": "jobkorea_hanacard:50397091",
-  "company": "하나카드",
-  "title": "2026년 하나카드 UX 설계 기획 계약직 수시채용",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50397091",
-  "start_at": null,
-  "end_at": null,
-  "career_type": "경력",
-  "employment_type": null,
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "card"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "인천광역시",
-    "sigungu": "서해구"
-   }
-  ],
-  "posted": "2026-11-22T19:31",
-  "via": "잡코리아"
- },
- {
   "b": "shinhancard",
   "id": "saramin_shinhancard:55234532",
   "company": "신한카드",
   "title": "신한카드 외국인 고객 전담 신용카드 모집",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55234532",
-  "start_at": "2026-10-08T00:00",
+  "start_at": "2026-10-09T00:00",
   "end_at": "2026-12-07T23:59",
   "career_type": "신입/경력",
   "employment_type": "위촉직",
@@ -993,7 +968,7 @@
     "sigungu": "중구"
    }
   ],
-  "posted": "2026-10-08T00:00",
+  "posted": "2026-10-09T00:00",
   "via": "사람인"
  },
  {
@@ -1002,7 +977,7 @@
   "company": "하나카드",
   "title": "2026 하나카드 애플리케이션 아키텍트 경력직 채용",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55342364",
-  "start_at": "2026-10-20T00:00",
+  "start_at": "2026-10-21T00:00",
   "end_at": null,
   "career_type": "경력",
   "employment_type": "정규직",
@@ -1018,7 +993,7 @@
     "sigungu": "서해구"
    }
   ],
-  "posted": "2026-10-20T00:00",
+  "posted": "2026-10-21T00:00",
   "via": "사람인"
  },
  {
@@ -2312,97 +2287,6 @@
   "via": ""
  },
  {
-  "b": "hanwha",
-  "id": "hanwha:20196",
-  "company": "한화시스템/ICT",
-  "title": "VLM Project Manager 경력사원 채용",
-  "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20196",
-  "start_at": "2026-11-17T15:00",
-  "end_at": "2026-11-29T23:59",
-  "career_type": "경력",
-  "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": "중구"
-   },
-   {
-    "sido": "경상남도",
-    "sigungu": "창원시"
-   },
-   {
-    "sido": "경상남도",
-    "sigungu": "거제시"
-   }
-  ],
-  "posted": "2026-11-17T15:00",
-  "via": ""
- },
- {
-  "b": "hanwha",
-  "id": "hanwha:20197",
-  "company": "한화시스템/ICT",
-  "title": "AI Agent Project Manager 경력사원 채용",
-  "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20197",
-  "start_at": "2026-11-17T15:00",
-  "end_at": "2026-11-29T23:59",
-  "career_type": "경력",
-  "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": "중구"
-   },
-   {
-    "sido": "경상남도",
-    "sigungu": "창원시"
-   },
-   {
-    "sido": "경상남도",
-    "sigungu": "거제시"
-   }
-  ],
-  "posted": "2026-11-17T15:00",
-  "via": ""
- },
- {
-  "b": "hanwha",
-  "id": "hanwha:20201",
-  "company": "한화시스템/ICT",
-  "title": "AX 전략기획 경력사원 채용",
-  "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20201",
-  "start_at": "2026-11-17T15:00",
-  "end_at": "2026-11-29T23:59",
-  "career_type": "경력",
-  "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": null
-   }
-  ],
-  "posted": "2026-11-17T15:00",
-  "via": ""
- },
- {
   "b": "hyundai",
   "id": "hyundai:2026-N2-209",
   "company": "현대자동차",
@@ -2716,8 +2600,8 @@
   "end_at": "2026-12-06T23:00",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -4144,8 +4028,8 @@
   "end_at": "2026-12-06T23:00",
   "career_type": "경력",
   "employment_type": "수시",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
