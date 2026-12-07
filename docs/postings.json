@@ -1,5 +1,30 @@
 [
  {
+  "b": "naver",
+  "id": "naver:30005775",
+  "company": "네이버클라우드",
+  "title": "[NAVER Cloud] AI Factory 사업개발 및 세일즈 (경력)",
+  "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005775&lang=ko",
+  "start_at": "2026-12-07T10:00",
+  "end_at": "2026-12-23T17:00",
+  "career_type": "경력",
+  "employment_type": "정규",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-12-07T10:00",
+  "via": ""
+ },
+ {
   "b": "coupang",
   "id": "coupang:8418448",
   "company": "쿠팡",
@@ -182,7 +207,7 @@
   "b": "cj",
   "id": "cj:J20261204041153",
   "company": "CJ제일제당",
-  "title": "AX Solution & Process Innovation Expert 경력 채용",
+  "title": "[CJ제일제당] AX Solution & Process Innovation Expert 경력 채용",
   "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/bestDetail.fo?direct=N&zz_jo_num=J20261204041153",
   "start_at": "2026-12-04T15:00",
   "end_at": null,
@@ -566,28 +591,6 @@
    }
   ],
   "posted": "2026-11-30T17:30",
-  "via": ""
- },
- {
-  "b": "kt",
-  "id": "kt:270968",
-  "company": "kt nasmedia",
-  "title": "2026년 11월 kt nasmedia 채용 (채용 시 마감)",
-  "url": "https://recruit.kt.com/careers/270968",
-  "start_at": "2026-11-02T10:00",
-  "end_at": "2026-11-30T23:59",
-  "career_type": "신입/경력",
-  "employment_type": "일반채용",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [
-   "데이터분석-데이터 분석 및 컨설팅"
-  ],
-  "regions": [],
-  "posted": "2026-11-02T10:00",
   "via": ""
  },
  {
@@ -1029,8 +1032,8 @@
   "end_at": "2026-12-07T17:00",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -1106,12 +1109,12 @@
   "company": "신한카드",
   "title": "신한카드 외국인 고객 전담 신용카드 모집",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55234532",
-  "start_at": "2026-10-08T00:00",
+  "start_at": "2026-10-09T00:00",
   "end_at": "2026-12-07T23:59",
   "career_type": "신입/경력",
   "employment_type": "위촉직",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "card"
   ],
@@ -1122,7 +1125,7 @@
     "sigungu": "중구"
    }
   ],
-  "posted": "2026-10-08T00:00",
+  "posted": "2026-10-09T00:00",
   "via": "사람인"
  },
  {
@@ -1131,7 +1134,7 @@
   "company": "하나카드",
   "title": "2026 하나카드 애플리케이션 아키텍트 경력직 채용",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55342364",
-  "start_at": "2026-10-20T00:00",
+  "start_at": "2026-10-21T00:00",
   "end_at": null,
   "career_type": "경력",
   "employment_type": "정규직",
@@ -1147,7 +1150,7 @@
     "sigungu": "서해구"
    }
   ],
-  "posted": "2026-10-20T00:00",
+  "posted": "2026-10-21T00:00",
   "via": "사람인"
  },
  {
@@ -2202,31 +2205,6 @@
  },
  {
   "b": "coupang",
-  "id": "coupang:8175787",
-  "company": "쿠팡",
-  "title": "[쿠팡] 사업전략 및 비즈니스 분석 담당자 (Eats Business Strategy & Analytics)",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8175787",
-  "start_at": "2026-09-03T13:30",
-  "end_at": null,
-  "career_type": null,
-  "employment_type": null,
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": null
-   }
-  ],
-  "posted": "2026-09-03T13:30",
-  "via": ""
- },
- {
-  "b": "coupang",
   "id": "coupang:8332845",
   "company": "쿠팡",
   "title": "[쿠팡] 이츠 카탈로그 데이터 분석 및 운영개선 담당자 (SQL/자동화) - 주니어",
@@ -2519,31 +2497,6 @@
  },
  {
   "b": "hyundai",
-  "id": "hyundai:2026-N2-414",
-  "company": "현대자동차",
-  "title": "[ICT] IT Project Manager - AX 과제 기획/관리/평가",
-  "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=414",
-  "start_at": "2026-11-16T09:00",
-  "end_at": "2026-11-30T17:05",
-  "career_type": "경력",
-  "employment_type": null,
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": "서초구"
-   }
-  ],
-  "posted": "2026-11-16T09:00",
-  "via": ""
- },
- {
-  "b": "hyundai",
   "id": "hyundai:2026-N2-322",
   "company": "현대자동차",
   "title": "[로보틱스랩] Perceptive AI 개발",
@@ -2565,56 +2518,6 @@
    }
   ],
   "posted": "2026-09-01T09:00",
-  "via": ""
- },
- {
-  "b": "hyundai",
-  "id": "hyundai:2026-N2-400",
-  "company": "현대자동차",
-  "title": "[제조AI] 제조 비전 AI 모델 운영 및 최적화",
-  "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=400",
-  "start_at": "2026-11-16T09:00",
-  "end_at": "2026-11-30T17:05",
-  "career_type": "경력",
-  "employment_type": null,
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "경기도",
-    "sigungu": "의왕시"
-   }
-  ],
-  "posted": "2026-11-16T09:00",
-  "via": ""
- },
- {
-  "b": "hyundai",
-  "id": "hyundai:2026-N2-395",
-  "company": "현대자동차",
-  "title": "로보틱스 및 AI 기술 전략",
-  "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=395",
-  "start_at": "2026-11-16T09:00",
-  "end_at": "2026-11-30T17:05",
-  "career_type": "경력",
-  "employment_type": null,
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": "서초구"
-   }
-  ],
-  "posted": "2026-11-16T09:00",
   "via": ""
  },
  {
@@ -2824,8 +2727,8 @@
   "end_at": "2026-12-07T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -3197,26 +3100,6 @@
    }
   ],
   "posted": "2026-11-20T10:00",
-  "via": ""
- },
- {
-  "b": "autoever",
-  "id": "autoever:245510",
-  "company": "현대오토에버",
-  "title": "[HMG AI 팩토리] 분야별 전문가 집중 채용 (~11/30)",
-  "url": "https://career.hyundai-autoever.com/ko/o/245510",
-  "start_at": "2026-11-19T09:21",
-  "end_at": "2026-11-30T23:59",
-  "career_type": null,
-  "employment_type": null,
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [],
-  "posted": "2026-11-19T09:21",
   "via": ""
  },
  {
@@ -3767,64 +3650,6 @@
   "via": ""
  },
  {
-  "b": "sk",
-  "id": "sk:R262529",
-  "company": "SK바이오사이언스",
-  "title": "AX Engineering (AI Application 개발) 경력사원 채용",
-  "url": "https://www.skcareers.com/Recruit/Detail/R262529",
-  "start_at": "2026-11-17T00:00",
-  "end_at": "2026-11-30T23:59",
-  "career_type": "경력",
-  "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "경기도",
-    "sigungu": null
-   },
-   {
-    "sido": "인천광역시",
-    "sigungu": null
-   }
-  ],
-  "posted": "2026-11-17T00:00",
-  "via": ""
- },
- {
-  "b": "sk",
-  "id": "sk:R262266",
-  "company": "SK주식회사(AX)",
-  "title": "반도체 Cloud/AI Platform 개발/운영 전문가 영입",
-  "url": "https://www.skcareers.com/Recruit/Detail/R262266",
-  "start_at": "2026-10-16T00:00",
-  "end_at": "2026-11-30T23:59",
-  "career_type": "경력",
-  "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "경기도",
-    "sigungu": "성남시"
-   },
-   {
-    "sido": "경기도",
-    "sigungu": "이천시"
-   }
-  ],
-  "posted": "2026-10-16T00:00",
-  "via": ""
- },
- {
   "b": "kbcard",
   "id": "kbcard:RC20261103038715",
   "company": "KB국민카드",
@@ -3900,60 +3725,6 @@
   "via": ""
  },
  {
-  "b": "lg",
-  "id": "lg:1002421",
-  "company": "LG이노텍",
-  "title": "[광학솔루션] R&D분야(개발기획/AI ISP/광기구설계) 경력사원 모집",
-  "url": "https://careers.lg.com/apply/detail?id=1002421",
-  "start_at": "2026-11-17T13:00",
-  "end_at": "2026-11-30T23:00",
-  "career_type": "경력",
-  "employment_type": "수시",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "경기도",
-    "sigungu": "안산시"
-   },
-   {
-    "sido": "경기도",
-    "sigungu": "파주시"
-   }
-  ],
-  "posted": "2026-11-17T13:00",
-  "via": ""
- },
- {
-  "b": "hyundaicard",
-  "id": "hyundaicard:134649",
-  "company": "현대카드",
-  "title": "[현대카드] 대손 충당금 관리",
-  "url": "https://careerhyundai.recruiter.co.kr/career/jobs/134649",
-  "start_at": "2026-11-16T19:00",
-  "end_at": "2026-11-30T23:59",
-  "career_type": "경력",
-  "employment_type": "경력",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "card"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": "영등포구"
-   }
-  ],
-  "posted": "2026-11-16T19:00",
-  "via": ""
- },
- {
   "b": "samsung",
   "id": "samsung:23523",
   "company": "삼성디스플레이",
@@ -3963,8 +3734,8 @@
   "end_at": "2026-12-07T17:00",
   "career_type": "경력",
   "employment_type": null,
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -4034,31 +3805,6 @@
    }
   ],
   "posted": "2025-09-01T06:00",
-  "via": ""
- },
- {
-  "b": "lg",
-  "id": "lg:1001432",
-  "company": "LG CNS",
-  "title": "[LG CNS] 어플리케이션 아키텍트/AI 아키텍트 모집(경력)",
-  "url": "https://careers.lg.com/apply/detail?id=1001432",
-  "start_at": "2026-03-11T09:00",
-  "end_at": "2026-11-30T23:00",
-  "career_type": "경력",
-  "employment_type": "수시",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": "강서구"
-   }
-  ],
-  "posted": "2026-03-11T09:00",
   "via": ""
  },
  {
