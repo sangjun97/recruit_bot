@@ -1,6 +1,56 @@
 [
  {
   "b": "coupang",
+  "id": "coupang:8466057",
+  "company": "쿠팡",
+  "title": "[Coupang Eats] Sr~Staff Data & Analytics (DAE / DA / DS)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8466057",
+  "start_at": "2026-12-09T10:44",
+  "end_at": null,
+  "career_type": "경력",
+  "employment_type": null,
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-12-09T10:44",
+  "via": ""
+ },
+ {
+  "b": "sk",
+  "id": "sk:R262660",
+  "company": "SK주식회사(AX)",
+  "title": "제조 에너지/화학 계열 AI/DT 과제수행 및 시스템 운영  담당자 영입 (울산 근무, 계약직)",
+  "url": "https://www.skcareers.com/Recruit/Detail/R262660",
+  "start_at": "2026-12-07T00:00",
+  "end_at": "2027-01-28T23:59",
+  "career_type": "경력",
+  "employment_type": "계약",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "울산광역시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-12-07T00:00",
+  "via": ""
+ },
+ {
+  "b": "coupang",
   "id": "coupang:8461917",
   "company": "쿠팡",
   "title": "Sr~Staff Data Scientist (Coupang Eats)",
@@ -103,8 +153,8 @@
   "end_at": "2026-12-23T17:00",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -672,8 +722,8 @@
   "end_at": "2026-12-09T10:00",
   "career_type": "경력",
   "employment_type": "계약",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -697,8 +747,8 @@
   "end_at": "2026-12-16T17:00",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -1203,7 +1253,7 @@
   "company": "신한카드",
   "title": "신한카드 외국인 고객 전담 신용카드 모집",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55234532",
-  "start_at": "2026-10-09T00:00",
+  "start_at": "2026-10-08T00:00",
   "end_at": "2026-12-07T23:59",
   "career_type": "신입/경력",
   "employment_type": "위촉직",
@@ -1219,7 +1269,7 @@
     "sigungu": "중구"
    }
   ],
-  "posted": "2026-10-09T00:00",
+  "posted": "2026-10-08T00:00",
   "via": "사람인"
  },
  {
