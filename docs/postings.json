@@ -1,5 +1,30 @@
 [
  {
+  "b": "hanacard",
+  "id": "jobkorea_hanacard:50520562",
+  "company": "하나카드",
+  "title": "2026 하나카드 정규직(경력) 채용(내부회계관리제도 전담 운영)",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50520562",
+  "start_at": null,
+  "end_at": null,
+  "career_type": "경력",
+  "employment_type": null,
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "card"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "인천광역시",
+    "sigungu": "서해구"
+   }
+  ],
+  "posted": "2026-12-11T10:55",
+  "via": "잡코리아"
+ },
+ {
   "b": "cj",
   "id": "cj:J20261209040681",
   "company": "TVING",
@@ -2259,8 +2284,8 @@
   "end_at": null,
   "career_type": null,
   "employment_type": null,
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
