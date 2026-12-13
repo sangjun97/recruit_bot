@@ -1430,7 +1430,7 @@
   "company": "하나카드",
   "title": "2026 하나카드 애플리케이션 아키텍트 경력직 채용",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55342364",
-  "start_at": "2026-10-21T00:00",
+  "start_at": "2026-10-20T00:00",
   "end_at": null,
   "career_type": "경력",
   "employment_type": "정규직",
@@ -1446,7 +1446,7 @@
     "sigungu": "서해구"
    }
   ],
-  "posted": "2026-10-21T00:00",
+  "posted": "2026-10-20T00:00",
   "via": "사람인"
  },
  {
@@ -2763,33 +2763,6 @@
  },
  {
   "b": "cj",
-  "id": "cj:J20261120040642",
-  "company": "CJ ENM",
-  "title": "[CJ ENM] 애널리틱스 엔지니어_경력채용",
-  "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/bestDetail.fo?direct=N&zz_jo_num=J20261120040642",
-  "start_at": "2026-11-20T11:25",
-  "end_at": "2026-12-06T23:00",
-  "career_type": "경력",
-  "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [
-   "데이터분석"
-  ],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": null
-   }
-  ],
-  "posted": "2026-11-20T11:25",
-  "via": ""
- },
- {
-  "b": "cj",
   "id": "cj:J20250604030537",
   "company": "CJ대한통운",
   "title": "[TES물류기술연구소] 'AI모델개발자' 경력사원 모집",
@@ -3930,31 +3903,6 @@
    }
   ],
   "posted": "2026-09-07T09:00",
-  "via": ""
- },
- {
-  "b": "lguplus",
-  "id": "lg:1002062",
-  "company": "LG유플러스",
-  "title": "[CTO] Speech AI 경력 채용",
-  "url": "https://careers.lg.com/apply/detail?id=1002062",
-  "start_at": "2026-11-23T09:00",
-  "end_at": "2026-12-06T23:00",
-  "career_type": "경력",
-  "employment_type": "수시",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": "강서구"
-   }
-  ],
-  "posted": "2026-11-23T09:00",
   "via": ""
  },
  {
