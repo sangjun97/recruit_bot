@@ -1,5 +1,120 @@
 [
  {
+  "b": "shinhanbank",
+  "id": "shinhanbank_ict:137336",
+  "company": "신한은행",
+  "title": "[신한은행] AI 보안(AX Security) 경력직 채용",
+  "url": "https://shinhandigital.recruiter.co.kr/career/jobs/137336",
+  "start_at": "2026-12-14T09:00",
+  "end_at": "2026-12-28T22:00",
+  "career_type": "경력",
+  "employment_type": "정보보호",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": "중구"
+   }
+  ],
+  "posted": "2026-12-14T09:00",
+  "via": ""
+ },
+ {
+  "b": "coupang",
+  "id": "coupang:8484159",
+  "company": "쿠팡",
+  "title": "[Coupang] Director, Pricing Operations (Agentic Ops & ML Data Engine)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8484159",
+  "start_at": "2026-12-14T06:44",
+  "end_at": null,
+  "career_type": "경력",
+  "employment_type": null,
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-12-14T06:44",
+  "via": ""
+ },
+ {
+  "b": "coupang",
+  "id": "coupang:8484170",
+  "company": "쿠팡",
+  "title": "[쿠팡] 가격 운영 디렉터 (AI 에이전트 기반 운영 및 ML 데이터 엔진)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8484170",
+  "start_at": "2026-12-14T08:08",
+  "end_at": null,
+  "career_type": null,
+  "employment_type": null,
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-12-14T08:08",
+  "via": ""
+ },
+ {
+  "b": "sk",
+  "id": "sk:R262716",
+  "company": "SK에코플랜트",
+  "title": "AI DC사업 공사(건축,전기,설비) 정규직 채용",
+  "url": "https://www.skcareers.com/Recruit/Detail/R262716",
+  "start_at": "2026-12-14T00:00",
+  "end_at": "2027-01-03T23:59",
+  "career_type": "경력",
+  "employment_type": "정규",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [],
+  "posted": "2026-12-14T00:00",
+  "via": ""
+ },
+ {
+  "b": "nhcard",
+  "id": "nhcard:91845",
+  "company": "NH농협카드",
+  "title": "NH농협은행 NH카드분사(카드공공사업팀 외 3개팀) 일반계약직직원 채용",
+  "url": "https://with.nonghyup.com/jbnf/jbnfDtl.do?jbnfSqno=91845",
+  "start_at": "2026-12-14T00:00",
+  "end_at": "2026-12-20T23:59",
+  "career_type": null,
+  "employment_type": "일반계약직",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "card"
+  ],
+  "roles": [],
+  "regions": [],
+  "posted": "2026-12-14T00:00",
+  "via": ""
+ },
+ {
   "b": "coupang",
   "id": "coupang:8466204",
   "company": "쿠팡",
@@ -1039,8 +1154,8 @@
   "end_at": "2026-12-13T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -1077,59 +1192,6 @@
    }
   ],
   "posted": "2026-09-14T10:30",
-  "via": ""
- },
- {
-  "b": "naver",
-  "id": "naver:30005757",
-  "company": "네이버웹툰",
-  "title": "[2027 상반기 채용연계형 인턴십] 네이버웹툰 AI Researcher",
-  "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005757&lang=ko",
-  "start_at": "2026-11-25T10:00",
-  "end_at": "2026-12-06T23:59",
-  "career_type": "신입",
-  "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "경기도",
-    "sigungu": "성남시"
-   }
-  ],
-  "posted": "2026-11-25T10:00",
-  "via": ""
- },
- {
-  "b": "naver",
-  "id": "naver:30005756",
-  "company": "네이버웹툰",
-  "title": "[2027 상반기 채용연계형 인턴십] 네이버웹툰 Search Intelligence Engineer",
-  "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005756&lang=ko",
-  "start_at": "2026-11-25T10:00",
-  "end_at": "2026-12-06T23:59",
-  "career_type": "신입",
-  "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [
-   "AI/ML",
-   "AI/ML·Data Engineering·Data Science (네이버 직무 분류)"
-  ],
-  "regions": [
-   {
-    "sido": "경기도",
-    "sigungu": "성남시"
-   }
-  ],
-  "posted": "2026-11-25T10:00",
   "via": ""
  },
  {
@@ -1308,8 +1370,8 @@
   "end_at": "2026-12-13T23:59",
   "career_type": null,
   "employment_type": "전문직",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "card"
   ],
@@ -1430,7 +1492,7 @@
   "company": "하나카드",
   "title": "2026 하나카드 애플리케이션 아키텍트 경력직 채용",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55342364",
-  "start_at": "2026-10-20T00:00",
+  "start_at": "2026-10-21T00:00",
   "end_at": null,
   "career_type": "경력",
   "employment_type": "정규직",
@@ -1446,7 +1508,7 @@
     "sigungu": "서해구"
    }
   ],
-  "posted": "2026-10-20T00:00",
+  "posted": "2026-10-21T00:00",
   "via": "사람인"
  },
  {
@@ -3231,8 +3293,8 @@
   "end_at": "2026-12-13T23:59",
   "career_type": "신입",
   "employment_type": "인턴",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -3753,8 +3815,8 @@
   "end_at": "2026-12-13T23:59",
   "career_type": "경력",
   "employment_type": "계약직",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "card"
   ],
@@ -3778,8 +3840,8 @@
   "end_at": "2026-12-13T23:59",
   "career_type": "경력",
   "employment_type": "계약직",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "card"
   ],
