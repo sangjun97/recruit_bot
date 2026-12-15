@@ -1,9 +1,84 @@
 [
  {
   "b": "hanwha",
+  "id": "hanwha:19686",
+  "company": "한화생명",
+  "title": "투자AI팀 'AI 모델링 엔지니어' 전문인력 채용(대리급)",
+  "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19686",
+  "start_at": "2026-12-14T15:00",
+  "end_at": "2026-12-28T23:59",
+  "career_type": "경력",
+  "employment_type": "정규",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": "영등포구"
+   }
+  ],
+  "posted": "2026-12-14T15:00",
+  "via": ""
+ },
+ {
+  "b": "coupang",
+  "id": "coupang:8486844",
+  "company": "쿠팡",
+  "title": "Staff Data Scientist, Product Analytics",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8486844",
+  "start_at": "2026-12-15T13:34",
+  "end_at": null,
+  "career_type": "경력",
+  "employment_type": null,
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-12-15T13:34",
+  "via": ""
+ },
+ {
+  "b": "coupang",
+  "id": "coupang:8484553",
+  "company": "쿠팡",
+  "title": "[CPLB] 오퍼레이션 프로세스 자동화(AX) 담당자 (신입~3년)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8484553",
+  "start_at": "2026-12-15T11:23",
+  "end_at": null,
+  "career_type": "신입",
+  "employment_type": null,
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-12-15T11:23",
+  "via": ""
+ },
+ {
+  "b": "hanwha",
   "id": "hanwha:19524",
   "company": "한화생명",
-  "title": "[한화생명] 보험AI팀 'AI Project Manager' 경력채용 (과장급)",
+  "title": "[한화생명] TechInfra실 'AI Project Manager' 경력채용 (대리~과장급)",
   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19524",
   "start_at": "2026-12-14T17:00",
   "end_at": "2026-12-28T23:59",
