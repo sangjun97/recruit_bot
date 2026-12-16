@@ -1,5 +1,25 @@
 [
  {
+  "b": "doosan",
+  "id": "doosan:1000368317",
+  "company": "두산테스나",
+  "title": "AX 경력 채용",
+  "url": "https://career.doosan.com/dsp/sa/RecList.jsp",
+  "start_at": "2026-12-16T00:00",
+  "end_at": "2027-01-31T23:59",
+  "career_type": "경력",
+  "employment_type": null,
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [],
+  "posted": "2026-12-16T00:00",
+  "via": ""
+ },
+ {
   "b": "coupang",
   "id": "coupang:8491763",
   "company": "쿠팡",
@@ -860,26 +880,6 @@
   "roles": [],
   "regions": [],
   "posted": "2026-12-02T14:01",
-  "via": ""
- },
- {
-  "b": "nhcard",
-  "id": "nhcard:91552",
-  "company": "NH농협카드",
-  "title": "NH농협은행 NH카드분사(카드디지털회원관리점 외 1팀) 일반계약직직원 채용",
-  "url": "https://with.nonghyup.com/jbnf/jbnfDtl.do?jbnfSqno=91552",
-  "start_at": "2026-12-03T00:00",
-  "end_at": "2026-12-09T23:59",
-  "career_type": null,
-  "employment_type": "일반계약직",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "card"
-  ],
-  "roles": [],
-  "regions": [],
-  "posted": "2026-12-03T00:00",
   "via": ""
  },
  {
@@ -2428,31 +2428,6 @@
    }
   ],
   "posted": "2026-10-12T10:17",
-  "via": ""
- },
- {
-  "b": "coupang",
-  "id": "coupang:8364665",
-  "company": "쿠팡",
-  "title": "[쿠팡] CS 리드타임 데이터 분석 담당자",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8364665",
-  "start_at": "2026-11-11T08:34",
-  "end_at": null,
-  "career_type": null,
-  "employment_type": null,
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": null
-   }
-  ],
-  "posted": "2026-11-11T08:34",
   "via": ""
  },
  {
