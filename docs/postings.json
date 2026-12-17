@@ -1,5 +1,30 @@
 [
  {
+  "b": "naver",
+  "id": "naver:30005850",
+  "company": "스노우",
+  "title": "[SNOW] AI 콘텐츠 디자이너 (계약직)",
+  "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005850&lang=ko",
+  "start_at": "2026-12-17T15:00",
+  "end_at": "2027-01-03T23:59",
+  "career_type": "무관",
+  "employment_type": "계약",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "경기도",
+    "sigungu": "성남시"
+   }
+  ],
+  "posted": "2026-12-17T15:00",
+  "via": ""
+ },
+ {
   "b": "coupang",
   "id": "coupang:8461778",
   "company": "쿠팡",
@@ -254,8 +279,8 @@
   "end_at": null,
   "career_type": "신입",
   "employment_type": null,
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -279,8 +304,8 @@
   "end_at": "2026-12-28T23:59",
   "career_type": "경력",
   "employment_type": "정규/계약",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -2628,31 +2653,6 @@
    }
   ],
   "posted": "2026-10-01T17:14",
-  "via": ""
- },
- {
-  "b": "coupang",
-  "id": "coupang:8332845",
-  "company": "쿠팡",
-  "title": "[쿠팡] 이츠 카탈로그 데이터 분석 및 운영개선 담당자 (SQL/자동화) - 주니어",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8332845",
-  "start_at": "2026-10-30T18:40",
-  "end_at": null,
-  "career_type": null,
-  "employment_type": null,
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": null
-   }
-  ],
-  "posted": "2026-10-30T18:40",
   "via": ""
  },
  {
