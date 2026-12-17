@@ -1,6 +1,81 @@
 [
  {
   "b": "coupang",
+  "id": "coupang:8461778",
+  "company": "쿠팡",
+  "title": "Staff Data Scientist (Eats AI & Automation)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8461778",
+  "start_at": "2026-12-17T12:55",
+  "end_at": null,
+  "career_type": "경력",
+  "employment_type": null,
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-12-17T12:55",
+  "via": ""
+ },
+ {
+  "b": "coupang",
+  "id": "coupang:8497504",
+  "company": "쿠팡",
+  "title": "[쿠팡페이] IT & AI Compliance 담당자",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8497504",
+  "start_at": "2026-12-17T14:38",
+  "end_at": null,
+  "career_type": null,
+  "employment_type": null,
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-12-17T14:38",
+  "via": ""
+ },
+ {
+  "b": "shinhancard",
+  "id": "saramin_shinhancard:55865144",
+  "company": "신한카드",
+  "title": "[신한카드] 임원 업무지원(비서) 계약직 채용",
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865144",
+  "start_at": null,
+  "end_at": null,
+  "career_type": "신입/경력",
+  "employment_type": "계약직",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "card"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": "중구"
+   }
+  ],
+  "posted": "2026-12-17T16:02",
+  "via": "사람인"
+ },
+ {
+  "b": "coupang",
   "id": "coupang:8258113",
   "company": "쿠팡",
   "title": "[쿠팡] 리테일 운영기획 매니저 (프로세스 개선 및 AI 활용)",
@@ -1586,7 +1661,7 @@
   "company": "하나카드",
   "title": "2026 하나카드 애플리케이션 아키텍트 경력직 채용",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55342364",
-  "start_at": "2026-10-21T00:00",
+  "start_at": "2026-10-20T00:00",
   "end_at": null,
   "career_type": "경력",
   "employment_type": "정규직",
@@ -1602,7 +1677,7 @@
     "sigungu": "서해구"
    }
   ],
-  "posted": "2026-10-21T00:00",
+  "posted": "2026-10-20T00:00",
   "via": "사람인"
  },
  {
@@ -2702,7 +2777,7 @@
   "title": "NPU 딥러닝 컴파일러 개발",
   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=209",
   "start_at": "2026-06-15T09:00",
-  "end_at": "2026-12-31T23:59",
+  "end_at": "2027-12-31T23:59",
   "career_type": "경력",
   "employment_type": null,
   "status": "접수중",
@@ -2727,7 +2802,7 @@
   "title": "[AVP] 모빌리티 서비스 Data Engineer",
   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=98",
   "start_at": "2026-03-20T09:00",
-  "end_at": "2026-12-31T23:59",
+  "end_at": "2027-01-31T23:59",
   "career_type": "경력",
   "employment_type": null,
   "status": "접수중",
@@ -2752,7 +2827,7 @@
   "title": "[AVP] 모빌리티 플랫폼 Infra Engineer",
   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=99",
   "start_at": "2026-03-20T09:00",
-  "end_at": "2026-12-31T23:59",
+  "end_at": "2027-01-31T23:59",
   "career_type": "경력",
   "employment_type": null,
   "status": "접수중",
@@ -2804,7 +2879,7 @@
   "title": "[로보틱스랩] Perceptive AI 개발",
   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=322",
   "start_at": "2026-09-01T09:00",
-  "end_at": "2026-12-31T23:59",
+  "end_at": "2027-12-31T23:59",
   "career_type": "경력",
   "employment_type": null,
   "status": "접수중",
@@ -3594,7 +3669,7 @@
   "title": "Data Platform Engineer",
   "url": "https://www.skcareers.com/Recruit/Detail/R262339",
   "start_at": "2026-10-26T00:00",
-  "end_at": "2026-12-31T23:59",
+  "end_at": "2027-06-30T23:59",
   "career_type": "경력",
   "employment_type": "정규",
   "status": "접수중",
@@ -3619,7 +3694,7 @@
   "title": "AI Agent Engineer",
   "url": "https://www.skcareers.com/Recruit/Detail/R262196",
   "start_at": "2026-10-12T00:00",
-  "end_at": "2026-12-31T23:59",
+  "end_at": "2027-06-30T23:59",
   "career_type": "경력",
   "employment_type": "정규",
   "status": "접수중",
@@ -3644,7 +3719,7 @@
   "title": "Data Analytics (리더)",
   "url": "https://www.skcareers.com/Recruit/Detail/R262169",
   "start_at": "2026-10-07T00:00",
-  "end_at": "2026-12-31T23:59",
+  "end_at": "2027-06-30T23:59",
   "career_type": "경력",
   "employment_type": "정규",
   "status": "접수중",
@@ -3669,7 +3744,7 @@
   "title": "LLMOps Engineer",
   "url": "https://www.skcareers.com/Recruit/Detail/R262015",
   "start_at": "2026-09-17T00:00",
-  "end_at": "2026-12-31T23:59",
+  "end_at": "2027-06-30T23:59",
   "career_type": "경력",
   "employment_type": "정규",
   "status": "접수중",
@@ -3694,7 +3769,7 @@
   "title": "AI Agent TPM (Technical Project Manager)",
   "url": "https://www.skcareers.com/Recruit/Detail/R261800",
   "start_at": "2026-08-18T00:00",
-  "end_at": "2026-12-31T23:59",
+  "end_at": "2027-06-30T23:59",
   "career_type": "경력",
   "employment_type": "정규",
   "status": "접수중",
