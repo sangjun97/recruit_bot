@@ -1,5 +1,50 @@
 [
  {
+  "b": "cj",
+  "id": "cj:J20260619039118",
+  "company": "CJ ENM",
+  "title": "[CJ ENM] Mnet Plus Data Engineer",
+  "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/bestDetail.fo?direct=N&zz_jo_num=J20260619039118",
+  "start_at": "2026-06-19T17:00",
+  "end_at": null,
+  "career_type": "경력",
+  "employment_type": "정규",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-06-19T17:00",
+  "via": ""
+ },
+ {
+  "b": "coupang",
+  "id": "coupang:8492362",
+  "company": "쿠팡",
+  "title": "[CES] CX 운영기획 담당자 (Customer Service & Analytics)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8492362",
+  "start_at": "2026-12-18T09:24",
+  "end_at": null,
+  "career_type": null,
+  "employment_type": null,
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [],
+  "posted": "2026-12-18T09:24",
+  "via": ""
+ },
+ {
   "b": "naver",
   "id": "naver:30005850",
   "company": "스노우",
@@ -80,7 +125,7 @@
   "company": "신한카드",
   "title": "[신한카드] 임원 업무지원(비서) 계약직 채용",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865144",
-  "start_at": null,
+  "start_at": "2026-12-17T00:00",
   "end_at": null,
   "career_type": "신입/경력",
   "employment_type": "계약직",
@@ -96,7 +141,7 @@
     "sigungu": "중구"
    }
   ],
-  "posted": "2026-12-17T16:02",
+  "posted": "2026-12-17T00:00",
   "via": "사람인"
  },
  {
@@ -2015,8 +2060,8 @@
   "end_at": null,
   "career_type": "인턴",
   "employment_type": "인턴",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -2628,31 +2673,6 @@
    }
   ],
   "posted": "2026-10-14T09:24",
-  "via": ""
- },
- {
-  "b": "coupang",
-  "id": "coupang:8242506",
-  "company": "쿠팡",
-  "title": "[쿠팡] 비즈니스 분석가 (Business Analyst_Compliance Analytics)",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8242506",
-  "start_at": "2026-10-01T17:14",
-  "end_at": null,
-  "career_type": null,
-  "employment_type": null,
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": null
-   }
-  ],
-  "posted": "2026-10-01T17:14",
   "via": ""
  },
  {
