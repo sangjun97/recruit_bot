@@ -1,5 +1,55 @@
 [
  {
+  "b": "tmap",
+  "id": "sk:R262757",
+  "company": "티맵모빌리티",
+  "title": "Machine Learning Engineer",
+  "url": "https://www.skcareers.com/Recruit/Detail/R262757",
+  "start_at": "2026-12-18T00:00",
+  "end_at": "2027-06-30T23:59",
+  "career_type": "경력",
+  "employment_type": "정규",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-12-18T00:00",
+  "via": ""
+ },
+ {
+  "b": "sk",
+  "id": "sk:R262761",
+  "company": "SK주식회사(AX)",
+  "title": "제조 에너지/화학 계열 AI/DT 및 시스템 담당자 영입 (울산 근무)",
+  "url": "https://www.skcareers.com/Recruit/Detail/R262761",
+  "start_at": "2026-12-18T00:00",
+  "end_at": "2027-01-28T23:59",
+  "career_type": "경력",
+  "employment_type": "정규",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "울산광역시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-12-18T00:00",
+  "via": ""
+ },
+ {
   "b": "naver",
   "id": "naver:30005818",
   "company": "네이버랩스",
@@ -1424,11 +1474,11 @@
   "title": "경력직 전문직원 채용 (정보보안/침해사고대응) (지원기간 연장)",
   "url": "https://kbcard.careerlink.kr/jobs/RC20261126039844",
   "start_at": "2026-11-27T09:00",
-  "end_at": "2026-12-18T14:00",
+  "end_at": "2026-12-27T14:00",
   "career_type": "경력",
   "employment_type": "계약직",
-  "status": "접수마감",
-  "open": false,
+  "status": "접수중",
+  "open": true,
   "cats": [
    "card"
   ],
