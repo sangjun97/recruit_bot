@@ -228,7 +228,7 @@
   "company": "신한카드",
   "title": "[신한카드] 임원 업무지원(비서) 계약직 채용",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865144",
-  "start_at": "2026-12-18T00:00",
+  "start_at": "2026-12-17T00:00",
   "end_at": null,
   "career_type": "신입/경력",
   "employment_type": "계약직",
@@ -244,7 +244,7 @@
     "sigungu": "중구"
    }
   ],
-  "posted": "2026-12-18T00:00",
+  "posted": "2026-12-17T00:00",
   "via": "사람인"
  },
  {
@@ -257,8 +257,8 @@
   "end_at": null,
   "career_type": null,
   "employment_type": null,
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -3030,8 +3030,8 @@
   "end_at": null,
   "career_type": "경력",
   "employment_type": "정규직",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
