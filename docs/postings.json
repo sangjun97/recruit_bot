@@ -228,7 +228,7 @@
   "company": "신한카드",
   "title": "[신한카드] 임원 업무지원(비서) 계약직 채용",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865144",
-  "start_at": "2026-12-17T00:00",
+  "start_at": "2026-12-18T00:00",
   "end_at": null,
   "career_type": "신입/경력",
   "employment_type": "계약직",
@@ -244,7 +244,7 @@
     "sigungu": "중구"
    }
   ],
-  "posted": "2026-12-17T00:00",
+  "posted": "2026-12-18T00:00",
   "via": "사람인"
  },
  {
@@ -572,8 +572,8 @@
   "end_at": "2026-12-20T23:59",
   "career_type": null,
   "employment_type": "일반계약직",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "card"
   ],
@@ -1033,31 +1033,6 @@
   "via": ""
  },
  {
-  "b": "hanacard",
-  "id": "jobkorea_hanacard:50491217",
-  "company": "하나카드",
-  "title": "2026 하나카드 계약직 채용(하나금융그룹 상품 및 서비스 마케팅)",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50491217",
-  "start_at": null,
-  "end_at": null,
-  "career_type": "경력",
-  "employment_type": null,
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "card"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "인천광역시",
-    "sigungu": "서해구"
-   }
-  ],
-  "posted": "2026-12-06T17:43",
-  "via": "잡코리아"
- },
- {
   "b": "cj",
   "id": "cj:J20261204041153",
   "company": "CJ제일제당",
@@ -1165,8 +1140,8 @@
   "end_at": "2026-12-20T23:59",
   "career_type": "경력",
   "employment_type": "일반채용",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -1543,31 +1518,6 @@
   "via": ""
  },
  {
-  "b": "naver",
-  "id": "naver:30005755",
-  "company": "네이버웹툰",
-  "title": "[네이버웹툰] AI Engineer (웹툰/웹소설 자동 번역) (경력)",
-  "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005755&lang=ko",
-  "start_at": "2026-11-26T10:00",
-  "end_at": "2026-12-13T23:59",
-  "career_type": "경력",
-  "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "경기도",
-    "sigungu": "성남시"
-   }
-  ],
-  "posted": "2026-11-26T10:00",
-  "via": ""
- },
- {
   "b": "krafton",
   "id": "krafton:8798984002",
   "company": "크래프톤",
@@ -1759,26 +1709,6 @@
   "via": ""
  },
  {
-  "b": "nhcard",
-  "id": "nhcard:91324",
-  "company": "NH농협카드",
-  "title": "NH농협은행 NH카드분사 카드마케팅2팀 전문계약직 직원 채용공고",
-  "url": "https://with.nonghyup.com/jbnf/jbnfDtl.do?jbnfSqno=91324",
-  "start_at": "2026-11-24T00:00",
-  "end_at": "2026-12-13T23:59",
-  "career_type": null,
-  "employment_type": "전문직",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "card"
-  ],
-  "roles": [],
-  "regions": [],
-  "posted": "2026-11-24T00:00",
-  "via": ""
- },
- {
   "b": "krafton",
   "id": "krafton:8503653002",
   "company": "크래프톤",
@@ -1813,8 +1743,8 @@
   "end_at": "2026-12-20T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -1830,16 +1760,16 @@
  },
  {
   "b": "hanacard",
-  "id": "jobkorea_hanacard:50206712",
+  "id": "saramin_hanacard:55342364",
   "company": "하나카드",
   "title": "2026 하나카드 애플리케이션 아키텍트 경력직 채용",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50206712",
-  "start_at": null,
-  "end_at": null,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55342364",
+  "start_at": "2026-10-21T00:00",
+  "end_at": "2026-12-20T23:59",
   "career_type": "경력",
-  "employment_type": null,
-  "status": "접수중",
-  "open": true,
+  "employment_type": "정규직",
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "card"
   ],
@@ -1850,8 +1780,8 @@
     "sigungu": "서해구"
    }
   ],
-  "posted": "2026-11-22T19:31",
-  "via": "잡코리아"
+  "posted": "2026-10-21T00:00",
+  "via": "사람인"
  },
  {
   "b": "krafton",
@@ -3526,31 +3456,6 @@
   "via": ""
  },
  {
-  "b": "naver",
-  "id": "naver:30005739",
-  "company": "네이버웹툰",
-  "title": "[네이버웹툰] AI Engineer (체험형 인턴)",
-  "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005739&lang=ko",
-  "start_at": "2026-11-20T10:00",
-  "end_at": "2026-12-13T23:59",
-  "career_type": "신입",
-  "employment_type": "인턴",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "경기도",
-    "sigungu": "성남시"
-   }
-  ],
-  "posted": "2026-11-20T10:00",
-  "via": ""
- },
- {
   "b": "autoever",
   "id": "autoever:229073",
   "company": "현대오토에버",
@@ -4045,56 +3950,6 @@
    }
   ],
   "posted": "2026-10-30T00:00",
-  "via": ""
- },
- {
-  "b": "kbcard",
-  "id": "kbcard:RC20261103038715",
-  "company": "KB국민카드",
-  "title": "계약직원 채용 (단기채권 SV)",
-  "url": "https://kbcard.careerlink.kr/jobs/RC20261103038715",
-  "start_at": "2026-12-07T13:24",
-  "end_at": "2026-12-13T23:59",
-  "career_type": "경력",
-  "employment_type": "계약직",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "card"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": "종로구"
-   }
-  ],
-  "posted": "2026-12-07T13:24",
-  "via": ""
- },
- {
-  "b": "kbcard",
-  "id": "kbcard:RC20261103038723",
-  "company": "KB국민카드",
-  "title": "계약직원 채용 (단기채권 상담원 교육 SV)",
-  "url": "https://kbcard.careerlink.kr/jobs/RC20261103038723",
-  "start_at": "2026-12-07T13:29",
-  "end_at": "2026-12-13T23:59",
-  "career_type": "경력",
-  "employment_type": "계약직",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "card"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": "종로구"
-   }
-  ],
-  "posted": "2026-12-07T13:29",
   "via": ""
  },
  {
