@@ -1,5 +1,34 @@
 [
  {
+  "b": "sk",
+  "id": "sk:R262764",
+  "company": "SK주식회사(AX)",
+  "title": "반도체 영역 중심 제조 MIS(경영정보시스템)/ Legacy, AI Application 운영 전문가 영입",
+  "url": "https://www.skcareers.com/Recruit/Detail/R262764",
+  "start_at": "2026-12-18T00:00",
+  "end_at": "2027-01-28T23:59",
+  "career_type": "경력",
+  "employment_type": "정규",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "경기도",
+    "sigungu": "성남시"
+   },
+   {
+    "sido": "경기도",
+    "sigungu": "이천시"
+   }
+  ],
+  "posted": "2026-12-18T00:00",
+  "via": ""
+ },
+ {
   "b": "tmap",
   "id": "sk:R262757",
   "company": "티맵모빌리티",
@@ -2830,7 +2859,7 @@
   "title": "NPU 딥러닝 컴파일러 개발",
   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=209",
   "start_at": "2026-06-15T09:00",
-  "end_at": "2027-12-31T23:59",
+  "end_at": "2027-01-03T23:59",
   "career_type": "경력",
   "employment_type": null,
   "status": "접수중",
