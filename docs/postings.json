@@ -1,5 +1,125 @@
 [
  {
+  "b": "coupang",
+  "id": "coupang:8497393",
+  "company": "쿠팡",
+  "title": "Sr. Director, Machine Learning Engineering",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8497393",
+  "start_at": "2026-12-21T12:04",
+  "end_at": null,
+  "career_type": "경력",
+  "employment_type": null,
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-12-21T12:04",
+  "via": ""
+ },
+ {
+  "b": "coupang",
+  "id": "coupang:8027805",
+  "company": "쿠팡",
+  "title": "Staff Data Analyst (Coupang Eats)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8027805",
+  "start_at": "2026-06-26T18:22",
+  "end_at": null,
+  "career_type": "경력",
+  "employment_type": null,
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-06-26T18:22",
+  "via": ""
+ },
+ {
+  "b": "autoever",
+  "id": "autoever:245499",
+  "company": "현대오토에버",
+  "title": "[HMG AI 팩토리] 사업 및 상품 관리",
+  "url": "https://career.hyundai-autoever.com/ko/o/245499",
+  "start_at": "2026-12-21T12:36",
+  "end_at": null,
+  "career_type": "경력",
+  "employment_type": "정규",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [],
+  "posted": "2026-12-21T12:36",
+  "via": ""
+ },
+ {
+  "b": "sk",
+  "id": "sk:R262756",
+  "company": "SK온",
+  "title": "SK온 AI Tech 담당자 채용",
+  "url": "https://www.skcareers.com/Recruit/Detail/R262756",
+  "start_at": "2026-12-21T00:00",
+  "end_at": "2026-12-27T23:59",
+  "career_type": "신입",
+  "employment_type": "정규",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-12-21T00:00",
+  "via": ""
+ },
+ {
+  "b": "shinhancard",
+  "id": "saramin_shinhancard:55890039",
+  "company": "신한카드",
+  "title": "[신한카드] 발급실-발급,검수, 봉입,분류",
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55890039",
+  "start_at": null,
+  "end_at": "2027-01-20T23:59",
+  "career_type": "신입/경력",
+  "employment_type": "계약직",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "card"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": "동작구"
+   }
+  ],
+  "posted": "2026-12-21T15:09",
+  "via": "사람인"
+ },
+ {
   "b": "sk",
   "id": "sk:R262764",
   "company": "SK주식회사(AX)",
@@ -76,34 +196,6 @@
    }
   ],
   "posted": "2026-12-18T00:00",
-  "via": ""
- },
- {
-  "b": "naver",
-  "id": "naver:30005818",
-  "company": "네이버랩스",
-  "title": "[네이버랩스] Frontend Engineer (3D Graphics, 인턴십)",
-  "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005818&lang=ko",
-  "start_at": "2026-12-18T10:00",
-  "end_at": "2027-01-03T23:59",
-  "career_type": "신입",
-  "employment_type": "인턴",
-  "status": "접수중",
-  "open": true,
-  "cats": [
-   "ai"
-  ],
-  "roles": [
-   "AI/ML",
-   "AI/ML·Data Engineering·Data Science (네이버 직무 분류)"
-  ],
-  "regions": [
-   {
-    "sido": "경기도",
-    "sigungu": "성남시"
-   }
-  ],
-  "posted": "2026-12-18T10:00",
   "via": ""
  },
  {
@@ -257,7 +349,7 @@
   "company": "신한카드",
   "title": "[신한카드] 임원 업무지원(비서) 계약직 채용",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865144",
-  "start_at": "2026-12-18T00:00",
+  "start_at": "2026-12-17T00:00",
   "end_at": null,
   "career_type": "신입/경력",
   "employment_type": "계약직",
@@ -273,7 +365,7 @@
     "sigungu": "중구"
    }
   ],
-  "posted": "2026-12-18T00:00",
+  "posted": "2026-12-17T00:00",
   "via": "사람인"
  },
  {
@@ -375,7 +467,7 @@
   "b": "coupang",
   "id": "coupang:8490827",
   "company": "쿠팡",
-  "title": "[쿠팡] SOP & AI Prompt Development PM",
+  "title": "[쿠팡] Audit SOP Governance & AI Prompt Development",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8490827",
   "start_at": "2026-12-16T10:55",
   "end_at": null,
@@ -1793,7 +1885,7 @@
   "company": "하나카드",
   "title": "2026 하나카드 애플리케이션 아키텍트 경력직 채용",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55342364",
-  "start_at": "2026-10-21T00:00",
+  "start_at": "2026-10-20T00:00",
   "end_at": "2026-12-20T23:59",
   "career_type": "경력",
   "employment_type": "정규직",
@@ -1809,7 +1901,7 @@
     "sigungu": "서해구"
    }
   ],
-  "posted": "2026-10-21T00:00",
+  "posted": "2026-10-20T00:00",
   "via": "사람인"
  },
  {
