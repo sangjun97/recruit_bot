@@ -1,5 +1,34 @@
 [
  {
+  "b": "sk",
+  "id": "sk:R262781",
+  "company": "SK주식회사(AX)",
+  "title": "제조 AI/DATA 분야 (Data Hub 개발 PL) 영입",
+  "url": "https://www.skcareers.com/Recruit/Detail/R262781",
+  "start_at": "2026-12-21T00:00",
+  "end_at": "2027-01-28T23:59",
+  "career_type": "경력",
+  "employment_type": "정규",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "경기도",
+    "sigungu": null
+   },
+   {
+    "sido": "인천광역시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-12-21T00:00",
+  "via": ""
+ },
+ {
   "b": "coupang",
   "id": "coupang:8497393",
   "company": "쿠팡",
@@ -349,7 +378,7 @@
   "company": "신한카드",
   "title": "[신한카드] 임원 업무지원(비서) 계약직 채용",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865144",
-  "start_at": "2026-12-17T00:00",
+  "start_at": "2026-12-18T00:00",
   "end_at": null,
   "career_type": "신입/경력",
   "employment_type": "계약직",
@@ -365,7 +394,7 @@
     "sigungu": "중구"
    }
   ],
-  "posted": "2026-12-17T00:00",
+  "posted": "2026-12-18T00:00",
   "via": "사람인"
  },
  {
@@ -738,8 +767,8 @@
   "end_at": null,
   "career_type": "경력",
   "employment_type": null,
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "card"
   ],
@@ -1113,8 +1142,8 @@
   "end_at": "2026-12-21T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -1138,8 +1167,8 @@
   "end_at": "2026-12-21T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -1885,7 +1914,7 @@
   "company": "하나카드",
   "title": "2026 하나카드 애플리케이션 아키텍트 경력직 채용",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55342364",
-  "start_at": "2026-10-20T00:00",
+  "start_at": "2026-10-21T00:00",
   "end_at": "2026-12-20T23:59",
   "career_type": "경력",
   "employment_type": "정규직",
@@ -1901,7 +1930,7 @@
     "sigungu": "서해구"
    }
   ],
-  "posted": "2026-10-20T00:00",
+  "posted": "2026-10-21T00:00",
   "via": "사람인"
  },
  {
@@ -3019,31 +3048,6 @@
    }
   ],
   "posted": "2026-03-20T09:00",
-  "via": ""
- },
- {
-  "b": "hyundai",
-  "id": "hyundai:2026-N2-413",
-  "company": "현대자동차",
-  "title": "[ICT] Backend Developer - MLOps 개발",
-  "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=413",
-  "start_at": "2026-11-16T09:00",
-  "end_at": "2026-12-14T17:05",
-  "career_type": "경력",
-  "employment_type": null,
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": "서초구"
-   }
-  ],
-  "posted": "2026-11-16T09:00",
   "via": ""
  },
  {
