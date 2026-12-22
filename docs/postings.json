@@ -129,7 +129,7 @@
   "company": "신한카드",
   "title": "[신한카드] 발급실-발급,검수, 봉입,분류",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55890039",
-  "start_at": null,
+  "start_at": "2026-12-21T00:00",
   "end_at": "2027-01-20T23:59",
   "career_type": "신입/경력",
   "employment_type": "계약직",
@@ -145,7 +145,7 @@
     "sigungu": "동작구"
    }
   ],
-  "posted": "2026-12-21T15:09",
+  "posted": "2026-12-21T00:00",
   "via": "사람인"
  },
  {
@@ -378,7 +378,7 @@
   "company": "신한카드",
   "title": "[신한카드] 임원 업무지원(비서) 계약직 채용",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865144",
-  "start_at": "2026-12-18T00:00",
+  "start_at": "2026-12-17T00:00",
   "end_at": null,
   "career_type": "신입/경력",
   "employment_type": "계약직",
@@ -394,7 +394,7 @@
     "sigungu": "중구"
    }
   ],
-  "posted": "2026-12-18T00:00",
+  "posted": "2026-12-17T00:00",
   "via": "사람인"
  },
  {
@@ -2660,31 +2660,6 @@
  },
  {
   "b": "coupang",
-  "id": "coupang:7927865",
-  "company": "쿠팡",
-  "title": "Staff, Machine Learning Engineer - Coupang Play",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=7927865",
-  "start_at": "2026-05-19T23:06",
-  "end_at": null,
-  "career_type": "경력",
-  "employment_type": null,
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": null
-   }
-  ],
-  "posted": "2026-05-19T23:06",
-  "via": ""
- },
- {
-  "b": "coupang",
   "id": "coupang:8012236",
   "company": "쿠팡",
   "title": "Staff~Sr. Staff, Machine Learning Engineer (Ads Engineering)",
@@ -2731,31 +2706,6 @@
    }
   ],
   "posted": "2026-11-12T10:13",
-  "via": ""
- },
- {
-  "b": "coupang",
-  "id": "coupang:8354675",
-  "company": "쿠팡",
-  "title": "[CPLB] 오퍼레이션 프로세스 자동화(AX) 담당자 (신입~3년)",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8354675",
-  "start_at": "2026-11-06T16:28",
-  "end_at": null,
-  "career_type": "신입",
-  "employment_type": null,
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": null
-   }
-  ],
-  "posted": "2026-11-06T16:28",
   "via": ""
  },
  {
