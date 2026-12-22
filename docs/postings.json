@@ -1,5 +1,30 @@
 [
  {
+  "b": "coupang",
+  "id": "coupang:8508626",
+  "company": "쿠팡",
+  "title": "Senior Data Analyst (Analytics Team) - Coupang Play",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8508626",
+  "start_at": "2026-12-22T16:36",
+  "end_at": null,
+  "career_type": "경력",
+  "employment_type": null,
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-12-22T16:36",
+  "via": ""
+ },
+ {
   "b": "sk",
   "id": "sk:R262781",
   "company": "SK주식회사(AX)",
@@ -627,8 +652,8 @@
   "end_at": "2026-12-28T22:00",
   "career_type": "경력",
   "employment_type": "정보보호",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -1914,7 +1939,7 @@
   "company": "하나카드",
   "title": "2026 하나카드 애플리케이션 아키텍트 경력직 채용",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55342364",
-  "start_at": "2026-10-21T00:00",
+  "start_at": "2026-10-20T00:00",
   "end_at": "2026-12-20T23:59",
   "career_type": "경력",
   "employment_type": "정규직",
@@ -1930,7 +1955,7 @@
     "sigungu": "서해구"
    }
   ],
-  "posted": "2026-10-21T00:00",
+  "posted": "2026-10-20T00:00",
   "via": "사람인"
  },
  {
