@@ -1079,31 +1079,6 @@
   "via": ""
  },
  {
-  "b": "naver",
-  "id": "naver:30005778",
-  "company": "네이버",
-  "title": "[NAVER] AI 연구 엔지니어 (경력)",
-  "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005778&lang=ko",
-  "start_at": "2026-12-07T11:00",
-  "end_at": "2026-12-16T10:00",
-  "career_type": "경력",
-  "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "경기도",
-    "sigungu": "성남시"
-   }
-  ],
-  "posted": "2026-12-07T11:00",
-  "via": ""
- },
- {
   "b": "sk",
   "id": "sk:R262655",
   "company": "SK주식회사(AX)",
