@@ -1223,31 +1223,6 @@
   "via": ""
  },
  {
-  "b": "coupang",
-  "id": "coupang:8428590",
-  "company": "쿠팡",
-  "title": "[쿠팡로지스틱스서비스] 밀크런 운송 관리 및 데이터 분석 담당자 모집",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8428590",
-  "start_at": "2026-12-04T09:32",
-  "end_at": null,
-  "career_type": null,
-  "employment_type": null,
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": null
-   }
-  ],
-  "posted": "2026-12-04T09:32",
-  "via": ""
- },
- {
   "b": "naver",
   "id": "naver:30005787",
   "company": "네이버웹툰",
@@ -1909,7 +1884,7 @@
   "company": "하나카드",
   "title": "2026 하나카드 애플리케이션 아키텍트 경력직 채용",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55342364",
-  "start_at": "2026-10-21T00:00",
+  "start_at": "2026-10-20T00:00",
   "end_at": "2026-12-20T23:59",
   "career_type": "경력",
   "employment_type": "정규직",
@@ -1925,7 +1900,7 @@
     "sigungu": "서해구"
    }
   ],
-  "posted": "2026-10-21T00:00",
+  "posted": "2026-10-20T00:00",
   "via": "사람인"
  },
  {
@@ -2113,8 +2088,8 @@
   "end_at": null,
   "career_type": "인턴",
   "employment_type": "인턴",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -2451,31 +2426,6 @@
    }
   ],
   "posted": "2026-08-21T10:15",
-  "via": ""
- },
- {
-  "b": "coupang",
-  "id": "coupang:8354788",
-  "company": "쿠팡",
-  "title": "Senior~Staff, Data Analyst (Growth Marketing / Contract: 1년 6개월)",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8354788",
-  "start_at": "2026-11-09T11:24",
-  "end_at": null,
-  "career_type": "경력",
-  "employment_type": null,
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": null
-   }
-  ],
-  "posted": "2026-11-09T11:24",
   "via": ""
  },
  {
@@ -3458,46 +3408,6 @@
   "roles": [],
   "regions": [],
   "posted": "2026-09-03T16:28",
-  "via": ""
- },
- {
-  "b": "kakao",
-  "id": "kakao:S-4699",
-  "company": "카카오헬스케어",
-  "title": "[공동체] 카카오헬스케어 AI Native EHR 개발",
-  "url": "https://careers.kakao.com/jobs/S-4699",
-  "start_at": "2026-03-31T18:46",
-  "end_at": null,
-  "career_type": null,
-  "employment_type": "정규직",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [],
-  "posted": "2026-03-31T18:46",
-  "via": ""
- },
- {
-  "b": "kakao",
-  "id": "kakao:S-4689",
-  "company": "카카오헬스케어",
-  "title": "[공동체] 카카오헬스케어 Data Engineer(Healthcare)",
-  "url": "https://careers.kakao.com/jobs/S-4689",
-  "start_at": "2026-03-18T18:48",
-  "end_at": null,
-  "career_type": null,
-  "employment_type": "정규직",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [],
-  "posted": "2026-03-18T18:48",
   "via": ""
  },
  {
