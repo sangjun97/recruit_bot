@@ -194,7 +194,7 @@
   "company": "신한카드",
   "title": "[신한카드] 발급실-발급,검수, 봉입,분류",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55890039",
-  "start_at": "2026-12-21T00:00",
+  "start_at": "2026-12-22T00:00",
   "end_at": "2027-01-20T23:59",
   "career_type": "신입/경력",
   "employment_type": "계약직",
@@ -210,7 +210,7 @@
     "sigungu": "동작구"
    }
   ],
-  "posted": "2026-12-21T00:00",
+  "posted": "2026-12-22T00:00",
   "via": "사람인"
  },
  {
@@ -443,7 +443,7 @@
   "company": "신한카드",
   "title": "[신한카드] 임원 업무지원(비서) 계약직 채용",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865144",
-  "start_at": "2026-12-17T00:00",
+  "start_at": "2026-12-18T00:00",
   "end_at": "2026-12-24T23:59",
   "career_type": "신입/경력",
   "employment_type": "계약직",
@@ -459,7 +459,7 @@
     "sigungu": "중구"
    }
   ],
-  "posted": "2026-12-17T00:00",
+  "posted": "2026-12-18T00:00",
   "via": "사람인"
  },
  {
@@ -1859,7 +1859,7 @@
   "company": "하나카드",
   "title": "2026 하나카드 애플리케이션 아키텍트 경력직 채용",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55342364",
-  "start_at": "2026-10-20T00:00",
+  "start_at": "2026-10-21T00:00",
   "end_at": "2026-12-20T23:59",
   "career_type": "경력",
   "employment_type": "정규직",
@@ -1875,7 +1875,7 @@
     "sigungu": "서해구"
    }
   ],
-  "posted": "2026-10-20T00:00",
+  "posted": "2026-10-21T00:00",
   "via": "사람인"
  },
  {
@@ -3793,8 +3793,8 @@
   "end_at": "2026-12-25T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -3818,8 +3818,8 @@
   "end_at": "2026-12-25T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -3831,35 +3831,6 @@
    }
   ],
   "posted": "2026-11-04T00:00",
-  "via": ""
- },
- {
-  "b": "sk",
-  "id": "sk:R262392",
-  "company": "SK주식회사(AX)",
-  "title": "SAP BW/BDC/BI/Data Analytics 분야 전문가 영입",
-  "url": "https://www.skcareers.com/Recruit/Detail/R262392",
-  "start_at": "2026-10-30T00:00",
-  "end_at": "2026-12-18T23:59",
-  "career_type": "경력",
-  "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "경기도",
-    "sigungu": "성남시"
-   },
-   {
-    "sido": "서울특별시",
-    "sigungu": "종로구"
-   }
-  ],
-  "posted": "2026-10-30T00:00",
   "via": ""
  },
  {
