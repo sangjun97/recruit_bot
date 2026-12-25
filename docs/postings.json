@@ -194,7 +194,7 @@
   "company": "신한카드",
   "title": "[신한카드] 발급실-발급,검수, 봉입,분류",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55890039",
-  "start_at": "2026-12-22T00:00",
+  "start_at": "2026-12-21T00:00",
   "end_at": "2027-01-20T23:59",
   "career_type": "신입/경력",
   "employment_type": "계약직",
@@ -210,7 +210,7 @@
     "sigungu": "동작구"
    }
   ],
-  "posted": "2026-12-22T00:00",
+  "posted": "2026-12-21T00:00",
   "via": "사람인"
  },
  {
@@ -443,7 +443,7 @@
   "company": "신한카드",
   "title": "[신한카드] 임원 업무지원(비서) 계약직 채용",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865144",
-  "start_at": "2026-12-18T00:00",
+  "start_at": "2026-12-17T00:00",
   "end_at": "2026-12-24T23:59",
   "career_type": "신입/경력",
   "employment_type": "계약직",
@@ -459,33 +459,8 @@
     "sigungu": "중구"
    }
   ],
-  "posted": "2026-12-18T00:00",
+  "posted": "2026-12-17T00:00",
   "via": "사람인"
- },
- {
-  "b": "coupang",
-  "id": "coupang:8258113",
-  "company": "쿠팡",
-  "title": "[쿠팡] 리테일 운영기획 매니저 (프로세스 개선 및 AI 활용)",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8258113",
-  "start_at": "2026-12-17T09:39",
-  "end_at": null,
-  "career_type": null,
-  "employment_type": null,
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": null
-   }
-  ],
-  "posted": "2026-12-17T09:39",
-  "via": ""
  },
  {
   "b": "doosan",
@@ -2943,26 +2918,6 @@
    }
   ],
   "posted": "2026-09-01T09:00",
-  "via": ""
- },
- {
-  "b": "hyundaicapital",
-  "id": "hyundaicapital:RC20260828033736",
-  "company": "현대캐피탈",
-  "title": "AI Agent Ops Engineer",
-  "url": "https://career.hyundaicapital.com/jobs/RC20260828033736",
-  "start_at": null,
-  "end_at": null,
-  "career_type": "경력",
-  "employment_type": "정규직",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [],
-  "posted": "2026-11-22T16:25",
   "via": ""
  },
  {
