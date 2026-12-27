@@ -13,16 +13,21 @@ import httpx
 
 
 class Fetcher:
-    def __init__(self, user_agent: str, delay_sec: float = 1.5, timeout: float = 30.0, retry_wait_sec: float = 5.0):
+    def __init__(
+        self, user_agent: str, delay_sec: float = 1.5, timeout: float = 30.0, retry_wait_sec: float = 5.0,
+        connect_timeout: float = 10.0,
+    ):
         self.user_agent = user_agent
         self.delay_sec = delay_sec
         self.retry_wait_sec = retry_wait_sec
         self.http = httpx.Client(
             headers={"User-Agent": user_agent, "Accept-Language": "ko-KR,ko;q=0.9,en;q=0.5"},
-            timeout=timeout,
+            # 연결 자체가 안 되는 호스트(실행기 IP 를 막는 사이트)를 오래 기다리지 않는다
+            timeout=httpx.Timeout(timeout, connect=connect_timeout),
             follow_redirects=True,
         )
         self._last: dict[str, float] = {}
+        self._unreachable: set[str] = set()   # 이번 실행에서 다시 시도해도 연결되지 않은 호스트
         self._pw = None
         self._browser = None
         self._ctx = None
@@ -50,14 +55,22 @@ class Fetcher:
 
         403·401 같은 HTTP 오류는 서버가 분명히 답한 것이라 다시 시도하지 않는다.
         """
+        host = urlsplit(url).netloc
+        if host in self._unreachable:
+            # 같은 호스트를 쓰는 다른 소스(사람인 여러 곳)가 같은 시간 초과를 되풀이하지 않게 한다
+            raise httpx.ConnectError(f"{host} 에 이번 실행에서 이미 연결하지 못함")
         self.wait(url)
         try:
             resp = self.http.request(method, url, **kw)
         except httpx.TransportError as e:
-            print(f"  ! 연결 실패, 한 번 다시 시도: {type(e).__name__} {urlsplit(url).netloc}")
+            print(f"  ! 연결 실패, 한 번 다시 시도: {type(e).__name__} {host}")
             time.sleep(self.retry_wait_sec)
-            self._last[urlsplit(url).netloc] = time.monotonic()
-            resp = self.http.request(method, url, **kw)
+            self._last[host] = time.monotonic()
+            try:
+                resp = self.http.request(method, url, **kw)
+            except (httpx.ConnectError, httpx.ConnectTimeout):
+                self._unreachable.add(host)
+                raise
         resp.raise_for_status()
         return resp
 

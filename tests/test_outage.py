@@ -107,9 +107,15 @@ def test_connection_failure_is_retried_once():
     t = FlakyTransport(failures=1)
     assert fetcher(t).get("https://example.com/a").json() == {"ok": True} and t.calls == 2
     t = FlakyTransport(failures=2)
+    f = fetcher(t)
     with pytest.raises(httpx.ConnectTimeout):
-        fetcher(t).post("https://example.com/a", json={})
+        f.post("https://example.com/a", json={})
     assert t.calls == 2
+    # 두 번 다 연결되지 않은 호스트는 이번 실행에서 다시 두드리지 않는다. 다른 호스트는 그대로 요청한다
+    with pytest.raises(httpx.ConnectError):
+        f.get("https://example.com/b")
+    assert t.calls == 2
+    assert f.get("https://other.example.com/").json() == {"ok": True} and t.calls == 3
 
 
 def test_http_errors_are_not_retried():
