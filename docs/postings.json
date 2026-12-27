@@ -1,5 +1,55 @@
 [
  {
+  "b": "lg",
+  "id": "lg:1002500",
+  "company": "LG전자",
+  "title": "[CHO부문] 체험형(채용비연계형) 대학생 인턴 _ 채용브랜딩 / HR AX",
+  "url": "https://careers.lg.com/apply/detail?id=1002500",
+  "start_at": "2026-12-14T09:00",
+  "end_at": "2027-01-03T23:00",
+  "career_type": "인턴",
+  "employment_type": "수시",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": "영등포구"
+   }
+  ],
+  "posted": "2026-12-14T09:00",
+  "via": ""
+ },
+ {
+  "b": "lg",
+  "id": "lg:1002532",
+  "company": "LG CNS",
+  "title": "[LG CNS] AI Factory 구축/운영 분야 모집(경력)",
+  "url": "https://careers.lg.com/apply/detail?id=1002532",
+  "start_at": "2026-12-18T09:00",
+  "end_at": "2027-01-31T18:00",
+  "career_type": "경력",
+  "employment_type": "수시",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": "마포구"
+   }
+  ],
+  "posted": "2026-12-18T09:00",
+  "via": ""
+ },
+ {
   "b": "kakaomobility",
   "id": "kakao:S-4712",
   "company": "카카오모빌리티",
@@ -3921,11 +3971,11 @@
   "title": "[정보보안센터] 개인정보정책팀 Manager 경력채용",
   "url": "https://careers.lg.com/apply/detail?id=1001511",
   "start_at": "2026-12-02T09:00",
-  "end_at": "2026-12-20T23:00",
+  "end_at": "2027-01-06T16:00",
   "career_type": "경력",
   "employment_type": "수시",
-  "status": "접수마감",
-  "open": false,
+  "status": "접수중",
+  "open": true,
   "cats": [
    "ai"
   ],
@@ -3939,6 +3989,31 @@
    }
   ],
   "posted": "2026-12-02T09:00",
+  "via": ""
+ },
+ {
+  "b": "lguplus",
+  "id": "lg:1001889",
+  "company": "LG유플러스",
+  "title": "[정보보안센터] AI보안 담당자 경력채용",
+  "url": "https://careers.lg.com/apply/detail?id=1001889",
+  "start_at": "2026-11-10T09:00",
+  "end_at": "2027-01-06T16:00",
+  "career_type": "경력",
+  "employment_type": "수시",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": "강서구"
+   }
+  ],
+  "posted": "2026-11-10T09:00",
   "via": ""
  }
 ]
