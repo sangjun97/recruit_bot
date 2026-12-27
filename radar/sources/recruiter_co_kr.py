@@ -78,9 +78,10 @@ def _dt(s: str | None) -> datetime | None:
 class RecruiterCoKrSource(Source):
     def __init__(
         self, key: str, company: str, subdomain: str, title_companies: dict[str, str] | None = None,
-        list_path: str = "/career/recruit", min_interval_min: int = 0,
+        list_path: str = "/career/recruit", min_interval_min: int = 0, ci_blocked: str = "",
     ):
         self.key = key
+        self.ci_blocked = ci_blocked
         self.min_interval_min = min_interval_min   # 브라우저로 여는 소스라, 급하지 않은 곳은 간격을 둔다
         self.company = company
         self.subdomain = subdomain

@@ -17,20 +17,28 @@ from .status import KST, OPEN_STATUSES, effective_status, kst_naive
 TEMPLATES = Path(__file__).parent / "templates"
 
 
-def visible_postings(postings: list[dict], now_utc: datetime, hide_after_days: int) -> list[dict]:
-    """마감 상태를 계산하고, 마감 후 hide_after_days 가 지난 공고는 뺀다. 입력 dict 의 status 를 갱신한다."""
+def visible_postings(
+    postings: list[dict], now_utc: datetime, hide_after_days: int, source_seen: dict[str, str] | None = None
+) -> list[dict]:
+    """마감 상태를 계산하고, 마감 후 hide_after_days 가 지난 공고는 뺀다. 입력 dict 의 status 를 갱신한다.
+
+    source_seen 은 소스별로 목록을 마지막으로 읽은 시각이다(Database.source_seen). 수집이 실패 중인 소스의 공고는
+    마지막으로 읽었을 때의 상태로 남겨 둔다. 마감일이 지난 것만 마감으로 바꾼다.
+    """
+    seen = source_seen or {}
     hide_cut_end = (kst_naive(now_utc) - timedelta(days=hide_after_days)).isoformat(timespec="minutes")
     hide_cut_seen = (now_utc - timedelta(days=hide_after_days)).isoformat(timespec="seconds")
     out = []
     for p in postings:
         end_at, last_seen = p.get("end_at"), p.get("last_seen") or ""
-        # 마감일이 지났거나, 하루 넘게 공고 목록에서 사라졌으면 마감으로 본다
-        p["status"] = effective_status(p, now_utc)
-        if end_at:
-            if end_at < hide_cut_end:
+        # 마감일이 지났거나, 소스 목록을 읽었는데 하루 넘게 보이지 않으면 마감으로 본다
+        p["status"] = effective_status(p, now_utc, seen.get(p.get("source")))
+        if p["status"] not in OPEN_STATUSES:
+            if end_at:
+                if end_at < hide_cut_end:
+                    continue
+            elif last_seen and last_seen < hide_cut_seen:
                 continue
-        elif last_seen and last_seen < hide_cut_seen:
-            continue
         out.append(p)
     return out
 
@@ -68,6 +76,8 @@ def source_status(db: Database, sources: list) -> list[dict]:
             "name": s.company, "url": s.site_url,
             "fetched": r.get("fetched"), "error": bool(r.get("error")),
             "last_ok": _kst_label(r.get("last_ok")),
+            # GitHub 서버의 접속을 막는 사이트: 자동 실행에서는 건너뛰고 로컬 실행에서만 읽는다
+            "blocked": bool(getattr(s, "ci_blocked", "")),
         })
     return out
 
@@ -84,7 +94,7 @@ def _kst_label(iso_utc: str | None) -> str | None:
 
 def build_site(db: Database, out_dir: Path, hide_after_days: int = 7, sources: list | None = None) -> Path:
     out_dir.mkdir(parents=True, exist_ok=True)
-    postings = visible_postings(db.all_postings(), datetime.now(timezone.utc), hide_after_days)
+    postings = visible_postings(db.all_postings(), datetime.now(timezone.utc), hide_after_days, db.source_seen())
     postings = [p for p in postings if categorize_row(p)]   # 관심 분야 공고만 싣는다
     # 같은 공고가 공식 사이트와 포털, 또는 포털 두 곳에 있으면 하나만 싣는다
     for p in postings:

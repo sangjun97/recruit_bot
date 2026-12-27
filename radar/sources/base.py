@@ -25,6 +25,10 @@ class Source(ABC):
     portal: bool = False
     portal_name: str = ""   # 카드에 '○○ 경유'로 표시할 포털 이름
 
+    # GitHub Actions 실행기(해외·클라우드 IP)의 접속을 사이트가 막는 소스. 사유를 적어 두면 자동 실행에서는 건너뛰고
+    # 로컬 실행에서만 읽는다. 막힌 곳에 요청을 계속 보내지 않기 위한 표시다.
+    ci_blocked: str = ""
+
     # 근무지 문장을 LLM 에 보내도 되는지. robots.txt 가 AI 입력을 꺼리는 사이트는 False 로 두고 규칙으로만 추출한다.
     llm_ok: bool = True
 

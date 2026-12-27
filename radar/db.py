@@ -171,8 +171,30 @@ class Database:
         )
         return {r["source"]: dict(r) for r in rows}
 
+    def source_seen(self) -> dict[str, str]:
+        """소스별로 공고 목록을 마지막으로 끝까지 읽은 시각(UTC ISO).
+
+        성공한 실행 기록과, 저장된 공고를 마지막으로 본 시각 가운데 늦은 쪽이다. 실행 기록이 없는 오래된 DB 에서도 값이 나온다.
+        """
+        out: dict[str, str] = {}
+        for r in self.conn.execute("SELECT source, MAX(last_seen) AS t FROM postings GROUP BY source"):
+            if r["t"]:
+                out[r["source"]] = r["t"]
+        ok = "SELECT source, MAX(finished_at) AS t FROM runs WHERE error IS NULL AND finished_at IS NOT NULL GROUP BY source"
+        for r in self.conn.execute(ok):
+            if r["t"] and r["t"] > out.get(r["source"], ""):
+                out[r["source"]] = r["t"]
+        return out
+
     def prune_runs(self, keep: int = KEEP_RUNS) -> None:
-        self.conn.execute("DELETE FROM runs WHERE id <= (SELECT MAX(id) FROM runs) - ?", (keep,))
+        """최근 keep 건만 남긴다. 소스별 마지막 성공 기록은 오래돼도 남긴다(마지막 성공 시각과 '새 소스' 판단에 쓴다)."""
+        self.conn.execute(
+            """DELETE FROM runs
+               WHERE id <= (SELECT MAX(id) FROM runs) - ?
+                 AND id NOT IN (SELECT MAX(id) FROM runs
+                                WHERE error IS NULL AND finished_at IS NOT NULL GROUP BY source)""",
+            (keep,),
+        )
 
     # --- meta ---------------------------------------------------------------
     def get_meta(self, key: str) -> str | None:

@@ -18,7 +18,7 @@
 6. **저장 범위**: 제목, 접수 기간, 신입·경력 구분, 원문 링크, 직무명, 근무지 문장만 저장한다.
    본문, 연락처, 지원자 수, 담당자 정보는 응답에 섞여 와도 읽지 않는다. 로그인하지 않는다.
 7. **요청 빈도**: 같은 호스트에 1.5초 간격. 포털은 3시간에 한 번. 응답이 크거나 브라우저를 띄워야 하는 사이트는 수집 간격을 따로 둔다
-   (HD현대 3시간, 신한은행·현대글로비스·쿠팡 2시간, 신한카드·크래프톤 1시간).
+   (HD현대 3시간, 신한은행·현대글로비스·쿠팡·LG 2시간, 신한카드·크래프톤 1시간).
 
 ### 약관 유형
 
@@ -48,7 +48,7 @@
 | wooricard_open | 우리카드 (공채) | wooricard.careerlink.kr | /jobs 허용 | 없음 | careerlink | `careerlink.py` |
 | nhcard | NH농협카드 (NH농협은행 카드 부문) | with.nonghyup.com | 없음(오류 페이지) | C | 서버 렌더링 HTML. 법인=농협은행, 제목 '카드'로 좁혀 읽음 | `nonghyup.py` |
 | samsung | 삼성 계열사 + 삼성카드 | samsungcareers.com | 없음(302) | A | 목록 HTML 조각 + 상세 JSON, 같은 호스트 | `samsung_careers.py` |
-| lg | LG 계열사 | careers.lg.com | 없음(앱 페이지). API 호스트도 없음 | 없음 (지원자 개인정보 동의문만) | JSON API | `lg_careers.py` |
+| lg | LG 계열사 | careers.lg.com | 없음(앱 페이지). API 호스트도 없음 | 없음 (지원자 개인정보 동의문만) | 2026-12-09부터 API 앞에 봇 확인(Cloudflare)이 생겨 직접 호출은 401. **브라우저로 페이지를 열어 읽음** | `lg_careers.py` |
 | sk | SK 계열사 | skcareers.com | `Allow: /Recruit`. `/*?searchText=` 만 금지 | A | 목록 JSON + 상세 HTML, 같은 호스트 | `sk_careers.py` |
 | hyundai | 현대자동차 | talent.hyundai.com | `Allow: /` | B | JSON API, 같은 호스트 | `hmg.py` |
 | kia | 기아 | career.kia.com | `Allow: /` (무관한 26개 페이지만 금지) | B | 현대자동차와 같은 시스템 | `hmg.py` |
@@ -69,6 +69,7 @@
 | kbstar | KB국민은행 | kbstar.careerlink.kr | /jobs 허용 | 없음 | careerlink | `careerlink.py` |
 | shinhanbank | 신한은행 | shinhan.recruiter.co.kr `/career/jobs` | 페이지 허용. API 호스트는 전체 금지 | 없음 (개인정보 처리방침·이메일무단수집거부만 있음) | jobflex. **브라우저로 페이지를 열어 읽음** | `recruiter_co_kr.py` |
 | shinhanbank_ict | 신한은행 디지털/ICT | shinhandigital.recruiter.co.kr `/career/jobs` | 위와 같음 | 위와 같음 | 위와 같음 | `recruiter_co_kr.py` |
+| saramin_shinhanbank | 신한은행 (사람인 보완) | saramin.co.kr 기업별 공고 | 아래 "채용 포털" 참고 | 아래 참고 | 신한은행이 직접 올린 공고. 제목으로만 분류 | `saramin.py` |
 
 삼성카드는 삼성커리어스에, BC카드는 KT그룹 채용에 함께 올라온다. 두 회사는 카드사라 직무와 상관없이 전부 남긴다.
 
@@ -89,7 +90,13 @@ NH농협카드(NH농협은행 카드 부문)도 범농협 채용시스템에서 
 
 ### 브라우저로 페이지를 열어 읽는 사이트
 
-현대카드, 신한카드, 신한은행(2곳), 현대글로비스. 나머지 23곳은 브라우저 없이 사이트가 내려주는 목록을 바로 받는다.
+현대카드, 신한카드, 신한은행(2곳), 현대글로비스, LG. 나머지 22곳은 브라우저 없이 사이트가 내려주는 목록을 바로 받는다.
+
+- **LG Careers (2026-12-27)**: 12-09부터 `api.careers.lg.com` 이 봇 확인을 통과한 브라우저에만 답한다. 그 전에는 누구에게나 답했다.
+  `careers.lg.com/apply` 를 브라우저로 열면 페이지가 확인을 거친 뒤 목록을 받는다. 그 응답을 읽는다. 상세도 공고 페이지를 열어 같은 방식으로 읽고,
+  새로 저장할 공고만 연다. 확인을 속이는 장치(브라우저 위장 등)는 쓰지 않는다. 확인을 통과하지 못하면 "수집 실패"로 드러난다.
+- **신한은행 (2026-12-27)**: 12-21경부터 GitHub 실행기에서 열면 공고 페이지가 403 을 돌려준다. 국내 PC 에서는 열린다. 같은 솔루션을 쓰는
+  현대카드·현대글로비스는 막지 않아, 신한은행 쪽 설정으로 보인다. 막힌 곳에 요청을 계속 보내지 않도록 자동 실행에서는 건너뛴다(`ci_blocked`).
 
 - recruiter.co.kr(jobflex): `<기업>.recruiter.co.kr/robots.txt` 는 공고 페이지를 허용하고, 데이터가 오는
   `api-recruiter.recruiter.co.kr/robots.txt` 는 `User-agent: * / Disallow: /` 다.
@@ -139,6 +146,9 @@ NH농협카드(NH농협은행 카드 부문)도 범농협 채용시스템에서 
 - **사람인 공식 API**: 사람인은 채용 정보 Open API(oapi.saramin.co.kr)를 운영한다. 이용 신청을 해서 키를 받으면 페이지를 읽는 대신 API 로 바꿀 수 있다.
 - 사람인 기업 식별값(csn): 하나카드 `d3d0QVlUVzlSL0tPYjhoZ0lJd1Jvdz09`, 롯데카드 `NFQ1RmFyL0dhbGI4ZjdCOXorS1ZWQT09`, 신한카드 `WXlrQkdrMFZFUlo3NUVWZWc2YUZ5Zz09`.
   우리카드·현대카드·비씨카드는 사람인 기업 페이지에 공고가 없어 추가하지 않았다(2026-11-22).
+  신한은행 `ZmExenNMS3JoVXFtSHlzNUVidUJwUT09` (2026-12-27 추가. 공식 사이트가 GitHub 실행기를 막아서 보완용으로 씀).
+- **사람인 직무 분류 태그**: 올린 회사가 고르는 검색용 태그라 넓게 붙는다(보안 공고에 'AI(인공지능)'). 카드사는 전부 싣기 때문에 상관없지만,
+  AI·데이터 직무만 싣는 회사(신한은행)는 태그를 쓰지 않고 제목으로만 분류한다.
 
 ## 보류 (사용자 결정 필요)
 

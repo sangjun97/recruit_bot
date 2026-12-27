@@ -64,7 +64,10 @@ def test_runs_and_meta(tmp_path):
     for _ in range(10):
         db.finish_run(db.start_run("b"), 0, 0)
     db.prune_runs(keep=4)
-    assert db.conn.execute("SELECT COUNT(*) FROM runs").fetchone()[0] == 4
+    # 최근 4건 + 소스 a 의 마지막 성공 기록. 오래 실패한 소스가 '새 소스'로 보이지 않게 남겨 둔다
+    assert db.conn.execute("SELECT COUNT(*) FROM runs").fetchone()[0] == 5
+    assert db.has_successful_run("a") and db.last_runs()["b"]["last_ok"]
+    assert set(db.source_seen()) == {"a", "b"}
     assert db.get_meta("k") is None
     db.set_meta("k", "v1")
     db.set_meta("k", "v2")

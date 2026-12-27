@@ -12,6 +12,7 @@ from __future__ import annotations
 import argparse
 import dataclasses
 import json
+import os
 import sys
 import traceback
 from datetime import datetime, timedelta, timezone
@@ -29,6 +30,11 @@ from .site import build_site
 from .sources import SOURCES, get_sources
 from .sources.base import Source
 from .status import OPEN_STATUSES, is_open, kst_naive
+
+
+# 이 시간 넘게 한 번도 성공하지 못한 소스가 있으면 실행을 실패로 표시한다. 그보다 짧은 실패는 접속이 잠깐 끊긴 것으로 보고
+# 기록만 남긴다(GitHub 실행기에서 국내 사이트 접속이 가끔 끊겨, 소스 하나만 실패해도 실패로 표시하면 거의 매번 실패가 된다).
+PERSISTENT_AFTER = timedelta(hours=24)
 
 
 def _posting_open(p: Posting, now_utc: datetime) -> bool:
@@ -70,8 +76,10 @@ def _due(src: Source, db: Database, now_utc: datetime) -> bool:
 
 def collect(src: Source, f: Fetcher, db: Database, settings: Settings, now_utc: datetime) -> tuple[int, int]:
     """한 소스를 수집해 DB 에 반영한다. (목록 건수, 새로 저장한 관심 공고 수)를 돌려준다."""
-    first_time = not db.has_successful_run(src.key)   # 새로 추가된 소스: 이미 올라와 있던 공고는 알리지 않는다
     known = db.known(src.key)
+    # 새로 추가된 소스: 이미 올라와 있던 공고는 알리지 않는다. 저장된 공고가 있으면 새 소스가 아니다
+    # (오래 실패하다 복구된 소스는 그동안 올라온 공고를 알려야 한다)
+    first_time = not known and not db.has_successful_run(src.key)
     postings = src.fetch_list(f)
     new_count = 0
     for p in postings:
@@ -109,18 +117,19 @@ def collect(src: Source, f: Fetcher, db: Database, settings: Settings, now_utc: 
 def notify(db: Database, settings: Settings, args: argparse.Namespace, now_utc: datetime) -> bool:
     """아직 알리지 않은 관심 공고를 텔레그램으로 보낸다. 전송에 실패하면 False."""
     send_rows, closed_ids = [], []
+    seen = db.source_seen()
     for r in db.unnotified():
         row = dict(r)
         if not categorize_row(row):
             continue                      # 관심 분야가 아님. 분류 기준이 바뀌어 해당되면 그때 알린다
-        if not is_open(row, now_utc):
+        if not is_open(row, now_utc, seen.get(row["source"])):
             closed_ids.append(row["id"])  # 알리기 전에 마감된 공고는 보내지 않고 확인 처리
             continue
         send_rows.append(row)
     db.mark_notified(closed_ids)
 
     # 포털에서 읽은 공고가 이미 있는 공고(공식 사이트나 다른 포털)와 같으면 알리지 않는다
-    open_rows = [r for r in db.all_postings() if categorize_row(r) and is_open(r, now_utc)]
+    open_rows = [r for r in db.all_postings() if categorize_row(r) and is_open(r, now_utc, seen.get(r["source"]))]
     _, duplicates = drop_portal_duplicates(open_rows, [s.key for s in SOURCES], {s.key for s in SOURCES if s.portal})
     duplicate_ids = {r["id"] for r in duplicates}
     db.mark_notified([r["id"] for r in send_rows if r["id"] in duplicate_ids])
@@ -165,9 +174,13 @@ def cmd_run(args: argparse.Namespace) -> int:
     sources = get_sources(args.sources.split(",") if args.sources else None)
     now_utc = datetime.now(timezone.utc)
     failed: list[str] = []
+    on_ci = os.environ.get("GITHUB_ACTIONS") == "true"
 
     with Fetcher(settings.user_agent, settings.request_delay_sec) as f:
         for src in sources:
+            if on_ci and src.ci_blocked and not args.sources:
+                print(f"[{src.key}] GitHub 실행기의 접속을 사이트가 막아 건너뜀 ({src.ci_blocked})")
+                continue
             if not args.sources and not _due(src, db, now_utc):
                 print(f"[{src.key}] 수집 간격({src.min_interval_min}분)이 지나지 않아 건너뜀")
                 continue
@@ -206,10 +219,23 @@ def cmd_run(args: argparse.Namespace) -> int:
     if not args.no_site:
         out = build_site(db, settings.site_dir, settings.hide_closed_after_days, SOURCES)
         print(f"[site] {out}")
+    persistent = persistent_failures(failed, db.last_runs(), now_utc)
     db.close()
     if failed:
-        print(f"[run] 실패한 소스: {', '.join(failed)}")
-    return 1 if (failed or not notify_ok) else 0
+        print(f"[run] 이번 실행에서 실패한 소스: {', '.join(failed)}")
+    if persistent:
+        print(f"[run] 하루 넘게 수집하지 못한 소스: {', '.join(persistent)}")
+    return 1 if (persistent or not notify_ok) else 0
+
+
+def persistent_failures(failed: list[str], last_runs: dict[str, dict], now_utc: datetime) -> list[str]:
+    """이번에 실패한 소스 가운데 마지막 성공이 PERSISTENT_AFTER 보다 오래됐거나 성공한 적이 없는 것."""
+    out = []
+    for key in failed:
+        last_ok = (last_runs.get(key) or {}).get("last_ok")
+        if not last_ok or now_utc - datetime.fromisoformat(last_ok) > PERSISTENT_AFTER:
+            out.append(key)
+    return out
 
 
 def cmd_build_site(args: argparse.Namespace) -> int:

@@ -239,12 +239,12 @@
       {% for s in sources %}
       <tr>
         <td><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.name }}</a></td>
-        <td>{% if s.error %}<span class="warn">수집 실패</span>{% elif s.fetched is none %}-{% else %}{{ s.fetched }}건{% endif %}</td>
+        <td>{% if s.error %}<span class="warn">수집 실패</span>{% elif s.fetched is none %}-{% else %}{{ s.fetched }}건{% endif %}{% if s.blocked %} · PC 실행만{% endif %}</td>
         <td>{{ s.last_ok or '-' }}</td>
       </tr>
       {% endfor %}
     </table>
-    <p style="margin-top:8px">게시 공고 수는 사이트에 올라온 전체 공고 수입니다. 이 가운데 카드사 공고 전체와 AI·데이터 직무 공고만 위 목록에 보입니다.</p>
+    <p style="margin-top:8px">게시 공고 수는 사이트에 올라온 전체 공고 수입니다. 이 가운데 카드사 공고 전체와 AI·데이터 직무 공고만 위 목록에 보입니다. 수집에 실패한 곳의 공고는 마지막으로 읽었을 때의 상태로 남아 있습니다. 'PC 실행만'은 자동 수집 서버의 접속을 막는 사이트라 PC에서 직접 실행할 때만 갱신된다는 뜻입니다.</p>
   </details>
   {% endif %}
 </div></footer>

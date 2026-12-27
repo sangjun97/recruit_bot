@@ -61,7 +61,7 @@ def _career(text: str) -> str | None:
     return None
 
 
-def parse_list(html: str, source_key: str, company: str, now_kst: datetime) -> list[Posting]:
+def parse_list(html: str, source_key: str, company: str, now_kst: datetime, use_sectors: bool = True) -> list[Posting]:
     tree = HTMLParser(html)
     today = now_kst.replace(hour=0, minute=0, second=0, microsecond=0)
     out: list[Posting] = []
@@ -93,7 +93,7 @@ def parse_list(html: str, source_key: str, company: str, now_kst: datetime) -> l
                 career_type=_career(career_text),
                 employment_type=parts[1] if len(parts) > 1 else None,
                 status="접수마감" if closed else "접수중",
-                job_text="\n".join(dict.fromkeys(s for s in sectors if s)),
+                job_text="\n".join(dict.fromkeys(s for s in sectors if s)) if use_sectors else "",
                 location_raw=" ".join(place.text().split()) if place else None,
             )
         )
@@ -106,8 +106,9 @@ class SaraminCompanySource(Source):
     llm_ok = False          # 포털에서 읽은 문장은 LLM 에 보내지 않는다
     min_interval_min = 180  # 보완용이라 자주 읽지 않는다
 
-    def __init__(self, key: str, company: str, csn: str):
+    def __init__(self, key: str, company: str, csn: str, use_sectors: bool = True):
         self.key = key
+        self.use_sectors = use_sectors   # 사람인 직무 분류 태그를 AI·데이터 분류에 쓸지
         self.company = f"{company} (사람인)"
         self.posting_company = company
         self.csn = csn   # 사람인 기업 페이지 주소의 csn 값
@@ -117,4 +118,4 @@ class SaraminCompanySource(Source):
         html = f.get(f"{BASE}/zf_user/company-info/view-inner-recruit", params={"csn": self.csn}).text
         if "진행중" not in html and "list_item" not in html:
             raise RuntimeError("사람인 기업 공고 페이지 구조가 바뀌었거나 차단됨")
-        return parse_list(html, self.key, self.posting_company, datetime.now(KST).replace(tzinfo=None))
+        return parse_list(html, self.key, self.posting_company, datetime.now(KST).replace(tzinfo=None), self.use_sectors)

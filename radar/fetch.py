@@ -13,9 +13,10 @@ import httpx
 
 
 class Fetcher:
-    def __init__(self, user_agent: str, delay_sec: float = 1.5, timeout: float = 30.0):
+    def __init__(self, user_agent: str, delay_sec: float = 1.5, timeout: float = 30.0, retry_wait_sec: float = 5.0):
         self.user_agent = user_agent
         self.delay_sec = delay_sec
+        self.retry_wait_sec = retry_wait_sec
         self.http = httpx.Client(
             headers={"User-Agent": user_agent, "Accept-Language": "ko-KR,ko;q=0.9,en;q=0.5"},
             timeout=timeout,
@@ -39,14 +40,24 @@ class Fetcher:
 
     # --- HTTP -----------------------------------------------------------------
     def get(self, url: str, **kw) -> httpx.Response:
-        self.wait(url)
-        resp = self.http.get(url, **kw)
-        resp.raise_for_status()
-        return resp
+        return self._request("GET", url, **kw)
 
     def post(self, url: str, **kw) -> httpx.Response:
+        return self._request("POST", url, **kw)
+
+    def _request(self, method: str, url: str, **kw) -> httpx.Response:
+        """연결이 안 되거나 응답이 끊긴 경우에만 한 번 다시 시도한다(GitHub 실행기에서 국내 사이트 접속이 가끔 끊긴다).
+
+        403·401 같은 HTTP 오류는 서버가 분명히 답한 것이라 다시 시도하지 않는다.
+        """
         self.wait(url)
-        resp = self.http.post(url, **kw)
+        try:
+            resp = self.http.request(method, url, **kw)
+        except httpx.TransportError as e:
+            print(f"  ! 연결 실패, 한 번 다시 시도: {type(e).__name__} {urlsplit(url).netloc}")
+            time.sleep(self.retry_wait_sec)
+            self._last[urlsplit(url).netloc] = time.monotonic()
+            resp = self.http.request(method, url, **kw)
         resp.raise_for_status()
         return resp
 

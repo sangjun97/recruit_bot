@@ -106,7 +106,10 @@ def test_official_posting_wins_over_portal_copy_and_open_wins_over_closed():
 
 def test_portal_sources_are_flagged_and_throttled():
     portals = [s for s in SOURCES if s.portal]
-    assert {s.key for s in portals} == {"saramin_hanacard", "saramin_lottecard", "saramin_shinhancard", "jobkorea_hanacard", "jobkorea_lottecard"}
+    assert {s.key for s in portals} == {
+        "saramin_hanacard", "saramin_lottecard", "saramin_shinhancard", "jobkorea_hanacard", "jobkorea_lottecard",
+        "saramin_shinhanbank",
+    }
     assert all(s.min_interval_min >= 180 and not s.llm_ok for s in portals)
     keys = [s.key for s in SOURCES]
     assert keys.index("saramin_hanacard") < keys.index("jobkorea_hanacard")   # 겹치면 마감일 정보가 있는 사람인을 남긴다

@@ -96,9 +96,19 @@ SOURCES: list[Source] = [
     HDHyundaiSource(key="hd"),
     DoosanSource(key="doosan"),
     CareerlinkSource(key="kbstar", company="KB국민은행", site="https://kbstar.careerlink.kr", co_no="CO202507252710"),
-    RecruiterCoKrSource(key="shinhanbank", company="신한은행", subdomain="shinhan", list_path="/career/jobs", min_interval_min=120),
+    # 신한은행 채용 사이트는 2026-12-21경부터 GitHub 실행기의 접속에 403 을 돌려준다(국내 PC 에서는 열린다).
+    # 자동 실행에서는 건너뛰고, 신한은행이 사람인에 직접 올린 공고로 보완한다. 로컬에서 실행하면 공식 사이트도 읽는다.
+    RecruiterCoKrSource(
+        key="shinhanbank", company="신한은행", subdomain="shinhan", list_path="/career/jobs", min_interval_min=120,
+        ci_blocked="2026-12-21경부터 403",
+    ),
     RecruiterCoKrSource(
         key="shinhanbank_ict", company="신한은행", subdomain="shinhandigital", list_path="/career/jobs", min_interval_min=120,
+        ci_blocked="2026-12-21경부터 403",
+    ),
+    # 사람인의 직무 분류 태그는 넓게 붙어 있어(보안 공고에도 'AI(인공지능)') 카드사가 아닌 회사는 제목으로만 분류한다
+    SaraminCompanySource(
+        key="saramin_shinhanbank", company="신한은행", csn="ZmExenNMS3JoVXFtSHlzNUVidUJwUT09", use_sectors=False,
     ),
 ]
 
