@@ -642,8 +642,8 @@
   "end_at": "2026-12-28T22:00",
   "career_type": "경력",
   "employment_type": "정보보호",
-  "status": "접수마감",
-  "open": false,
+  "status": "접수중",
+  "open": true,
   "cats": [
    "ai"
   ],
@@ -3843,8 +3843,8 @@
   "end_at": "2026-12-31T23:00",
   "career_type": "신입/경력",
   "employment_type": "상시",
-  "status": "접수마감",
-  "open": false,
+  "status": "접수중",
+  "open": true,
   "cats": [
    "ai"
   ],
@@ -3868,8 +3868,8 @@
   "end_at": "2026-12-31T18:00",
   "career_type": "인턴",
   "employment_type": "상시",
-  "status": "접수마감",
-  "open": false,
+  "status": "접수중",
+  "open": true,
   "cats": [
    "ai"
   ],
@@ -3895,8 +3895,8 @@
   "end_at": "2027-03-31T18:00",
   "career_type": "신입/경력",
   "employment_type": "상시",
-  "status": "접수마감",
-  "open": false,
+  "status": "접수중",
+  "open": true,
   "cats": [
    "ai"
   ],
