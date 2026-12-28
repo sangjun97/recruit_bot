@@ -1285,8 +1285,8 @@
   "end_at": null,
   "career_type": null,
   "employment_type": "인턴",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -1310,8 +1310,8 @@
   "end_at": null,
   "career_type": null,
   "employment_type": "인턴",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -1398,28 +1398,6 @@
    }
   ],
   "posted": "2026-12-02T00:26",
-  "via": ""
- },
- {
-  "b": "kt",
-  "id": "kt:274051",
-  "company": "kt nasmedia",
-  "title": "2026년 12월 kt nasmedia 채용 (채용 시 마감)",
-  "url": "https://recruit.kt.com/careers/274051",
-  "start_at": "2026-12-01T10:00",
-  "end_at": "2026-12-31T23:59",
-  "career_type": "신입/경력",
-  "employment_type": "일반채용",
-  "status": "접수중",
-  "open": true,
-  "cats": [
-   "ai"
-  ],
-  "roles": [
-   "데이터분석-데이터 분석 및 컨설팅"
-  ],
-  "regions": [],
-  "posted": "2026-12-01T10:00",
   "via": ""
  },
  {
@@ -1527,8 +1505,8 @@
   "end_at": "2026-12-28T14:00",
   "career_type": "경력",
   "employment_type": "계약직",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "card"
   ],
@@ -2406,6 +2384,31 @@
    }
   ],
   "posted": "2026-11-03T09:17",
+  "via": ""
+ },
+ {
+  "b": "coupang",
+  "id": "coupang:8352094",
+  "company": "쿠팡",
+  "title": "Staff Security Engineer(AI-Driven Vulnerability Discovery & Remediation)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8352094",
+  "start_at": "2026-11-05T11:22",
+  "end_at": null,
+  "career_type": "경력",
+  "employment_type": null,
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-11-05T11:22",
   "via": ""
  },
  {
