@@ -244,7 +244,7 @@
   "company": "신한카드",
   "title": "[신한카드] 발급실-발급,검수, 봉입,분류",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55890039",
-  "start_at": "2026-12-21T00:00",
+  "start_at": "2026-12-22T00:00",
   "end_at": "2027-01-20T23:59",
   "career_type": "신입/경력",
   "employment_type": "계약직",
@@ -260,7 +260,7 @@
     "sigungu": "동작구"
    }
   ],
-  "posted": "2026-12-21T00:00",
+  "posted": "2026-12-22T00:00",
   "via": "사람인"
  },
  {
@@ -493,7 +493,7 @@
   "company": "신한카드",
   "title": "[신한카드] 임원 업무지원(비서) 계약직 채용",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865144",
-  "start_at": "2026-12-17T00:00",
+  "start_at": "2026-12-18T00:00",
   "end_at": "2026-12-24T23:59",
   "career_type": "신입/경력",
   "employment_type": "계약직",
@@ -509,7 +509,7 @@
     "sigungu": "중구"
    }
   ],
-  "posted": "2026-12-17T00:00",
+  "posted": "2026-12-18T00:00",
   "via": "사람인"
  },
  {
@@ -617,8 +617,8 @@
   "end_at": "2026-12-28T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -692,8 +692,8 @@
   "end_at": "2026-12-28T22:00",
   "career_type": "경력",
   "employment_type": "정보보호",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -1122,56 +1122,6 @@
    {
     "sido": "경기도",
     "sigungu": "성남시"
-   }
-  ],
-  "posted": "2026-12-07T00:00",
-  "via": ""
- },
- {
-  "b": "sk",
-  "id": "sk:R262583",
-  "company": "SK이노베이션",
-  "title": "Data Scientist 경력채용",
-  "url": "https://www.skcareers.com/Recruit/Detail/R262583",
-  "start_at": "2026-12-07T00:00",
-  "end_at": "2026-12-21T23:59",
-  "career_type": "경력",
-  "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": null
-   }
-  ],
-  "posted": "2026-12-07T00:00",
-  "via": ""
- },
- {
-  "b": "sk",
-  "id": "sk:R262588",
-  "company": "SK이노베이션",
-  "title": "AI/DT Engineer 경력채용",
-  "url": "https://www.skcareers.com/Recruit/Detail/R262588",
-  "start_at": "2026-12-07T00:00",
-  "end_at": "2026-12-21T23:59",
-  "career_type": "경력",
-  "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": null
    }
   ],
   "posted": "2026-12-07T00:00",
@@ -3308,8 +3258,8 @@
   "end_at": "2026-12-28T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -3333,8 +3283,8 @@
   "end_at": "2026-12-28T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -3358,8 +3308,8 @@
   "end_at": "2026-12-28T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -3383,8 +3333,8 @@
   "end_at": "2026-12-28T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -3408,8 +3358,8 @@
   "end_at": "2026-12-28T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -3433,8 +3383,8 @@
   "end_at": "2026-12-28T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -3460,8 +3410,8 @@
   "end_at": "2026-12-28T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
