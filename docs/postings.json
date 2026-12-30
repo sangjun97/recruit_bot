@@ -1,5 +1,25 @@
 [
  {
+  "b": "nhcard",
+  "id": "nhcard:92292",
+  "company": "NH농협카드",
+  "title": "NH농협은행 NH카드분사(카드가맹점사업팀,카드개인심사팀) 일반계약직직원 채용",
+  "url": "https://with.nonghyup.com/jbnf/jbnfDtl.do?jbnfSqno=92292",
+  "start_at": "2026-12-30T00:00",
+  "end_at": "2027-01-05T23:59",
+  "career_type": null,
+  "employment_type": "일반계약직",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "card"
+  ],
+  "roles": [],
+  "regions": [],
+  "posted": "2026-12-30T00:00",
+  "via": ""
+ },
+ {
   "b": "shinhancard",
   "id": "shinhancard:HPD-1-20261229",
   "company": "신한카드",
@@ -309,7 +329,7 @@
   "company": "신한카드",
   "title": "[신한카드] 발급실-발급,검수, 봉입,분류",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55890039",
-  "start_at": "2026-12-22T00:00",
+  "start_at": "2026-12-21T00:00",
   "end_at": "2027-01-20T23:59",
   "career_type": "신입/경력",
   "employment_type": "계약직",
@@ -325,7 +345,7 @@
     "sigungu": "동작구"
    }
   ],
-  "posted": "2026-12-22T00:00",
+  "posted": "2026-12-21T00:00",
   "via": "사람인"
  },
  {
@@ -558,7 +578,7 @@
   "company": "신한카드",
   "title": "[신한카드] 임원 업무지원(비서) 계약직 채용",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865144",
-  "start_at": "2026-12-18T00:00",
+  "start_at": "2026-12-17T00:00",
   "end_at": "2026-12-24T23:59",
   "career_type": "신입/경력",
   "employment_type": "계약직",
@@ -574,7 +594,7 @@
     "sigungu": "중구"
    }
   ],
-  "posted": "2026-12-18T00:00",
+  "posted": "2026-12-17T00:00",
   "via": "사람인"
  },
  {
@@ -1450,8 +1470,8 @@
   "end_at": null,
   "career_type": null,
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -1570,8 +1590,8 @@
   "end_at": null,
   "career_type": "인턴",
   "employment_type": "인턴",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -1911,8 +1931,8 @@
   "end_at": null,
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -1936,8 +1956,8 @@
   "end_at": null,
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -1953,31 +1973,6 @@
  },
  {
   "b": "krafton",
-  "id": "krafton:8835156002",
-  "company": "크래프톤",
-  "title": "[AI Research Div.] AI Operation Manager (경력무관 / 인턴)",
-  "url": "https://job-boards.greenhouse.io/krafton/jobs/8835156002",
-  "start_at": "2026-09-23T14:16",
-  "end_at": null,
-  "career_type": "인턴",
-  "employment_type": "인턴",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": null
-   }
-  ],
-  "posted": "2026-09-23T14:16",
-  "via": ""
- },
- {
-  "b": "krafton",
   "id": "krafton:8632414002",
   "company": "크래프톤",
   "title": "[AI Research Div.] Foundation Model Evaluation Engineer - 독자 AI 파운데이션 모델 (2년 이상 / 인턴)",
@@ -1986,8 +1981,8 @@
   "end_at": null,
   "career_type": "인턴",
   "employment_type": "인턴",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -2011,8 +2006,8 @@
   "end_at": null,
   "career_type": null,
   "employment_type": "계약",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -2036,8 +2031,8 @@
   "end_at": null,
   "career_type": "경력",
   "employment_type": "계약",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -2061,8 +2056,8 @@
   "end_at": null,
   "career_type": "경력",
   "employment_type": "계약",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -2086,8 +2081,8 @@
   "end_at": null,
   "career_type": "인턴",
   "employment_type": "인턴",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -2211,8 +2206,8 @@
   "end_at": null,
   "career_type": "경력",
   "employment_type": "계약",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -2611,8 +2606,8 @@
   "end_at": null,
   "career_type": "경력",
   "employment_type": null,
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
