@@ -1,5 +1,30 @@
 [
  {
+  "b": "sk",
+  "id": "sk:R262838",
+  "company": "SK텔레콤",
+  "title": "Voice AI Application 테스트 및 품질 관리 담당자",
+  "url": "https://www.skcareers.com/Recruit/Detail/R262838",
+  "start_at": "2026-12-30T00:00",
+  "end_at": "2027-01-05T23:59",
+  "career_type": "무관",
+  "employment_type": "계약",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2026-12-30T00:00",
+  "via": ""
+ },
+ {
   "b": "nhcard",
   "id": "nhcard:92292",
   "company": "NH농협카드",
@@ -1081,31 +1106,6 @@
    }
   ],
   "posted": "2026-12-08T00:00",
-  "via": ""
- },
- {
-  "b": "naver",
-  "id": "naver:30005775",
-  "company": "네이버클라우드",
-  "title": "[NAVER Cloud] AI Factory 사업개발 및 세일즈 (경력)",
-  "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005775&lang=ko",
-  "start_at": "2026-12-07T10:00",
-  "end_at": "2026-12-23T17:00",
-  "career_type": "경력",
-  "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": null
-   }
-  ],
-  "posted": "2026-12-07T10:00",
   "via": ""
  },
  {
