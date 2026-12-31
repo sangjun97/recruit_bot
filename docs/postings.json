@@ -354,7 +354,7 @@
   "company": "신한카드",
   "title": "[신한카드] 발급실-발급,검수, 봉입,분류",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55890039",
-  "start_at": "2026-12-21T00:00",
+  "start_at": "2026-12-22T00:00",
   "end_at": "2027-01-20T23:59",
   "career_type": "신입/경력",
   "employment_type": "계약직",
@@ -370,7 +370,7 @@
     "sigungu": "동작구"
    }
   ],
-  "posted": "2026-12-21T00:00",
+  "posted": "2026-12-22T00:00",
   "via": "사람인"
  },
  {
@@ -603,8 +603,8 @@
   "company": "신한카드",
   "title": "[신한카드] 임원 업무지원(비서) 계약직 채용",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865144",
-  "start_at": "2026-12-17T00:00",
-  "end_at": "2026-12-24T23:59",
+  "start_at": "2026-12-18T00:00",
+  "end_at": "2027-12-24T23:59",
   "career_type": "신입/경력",
   "employment_type": "계약직",
   "status": "접수마감",
@@ -619,7 +619,7 @@
     "sigungu": "중구"
    }
   ],
-  "posted": "2026-12-17T00:00",
+  "posted": "2026-12-18T00:00",
   "via": "사람인"
  },
  {
@@ -1420,8 +1420,8 @@
   "end_at": "2026-12-31T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -1795,6 +1795,106 @@
   ],
   "posted": "2026-06-26T15:02",
   "via": ""
+ },
+ {
+  "b": "shinhancard",
+  "id": "saramin_shinhancard:55646900",
+  "company": "신한카드",
+  "title": "[신한카드] 발급실-공카드, 카드 봉입 분류",
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55646900",
+  "start_at": "2026-11-24T00:00",
+  "end_at": "2027-11-26T23:59",
+  "career_type": "신입/경력",
+  "employment_type": "계약직",
+  "status": "접수마감",
+  "open": false,
+  "cats": [
+   "card"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": "동작구"
+   }
+  ],
+  "posted": "2026-11-24T00:00",
+  "via": "사람인"
+ },
+ {
+  "b": "shinhancard",
+  "id": "saramin_shinhancard:55466891",
+  "company": "신한카드",
+  "title": "[신한카드] 발급실- 공카드,봉입 업무",
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55466891",
+  "start_at": "2026-11-04T00:00",
+  "end_at": "2027-11-23T23:59",
+  "career_type": "신입/경력",
+  "employment_type": "계약직",
+  "status": "접수마감",
+  "open": false,
+  "cats": [
+   "card"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": "동작구"
+   }
+  ],
+  "posted": "2026-11-04T00:00",
+  "via": "사람인"
+ },
+ {
+  "b": "shinhancard",
+  "id": "saramin_shinhancard:55234532",
+  "company": "신한카드",
+  "title": "신한카드 외국인 고객 전담 신용카드 모집",
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55234532",
+  "start_at": "2026-10-09T00:00",
+  "end_at": "2027-12-07T23:59",
+  "career_type": "신입/경력",
+  "employment_type": "위촉직",
+  "status": "접수마감",
+  "open": false,
+  "cats": [
+   "card"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": "중구"
+   }
+  ],
+  "posted": "2026-10-09T00:00",
+  "via": "사람인"
+ },
+ {
+  "b": "hanacard",
+  "id": "saramin_hanacard:55342364",
+  "company": "하나카드",
+  "title": "2026 하나카드 애플리케이션 아키텍트 경력직 채용",
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55342364",
+  "start_at": "2026-10-21T00:00",
+  "end_at": "2027-12-20T23:59",
+  "career_type": "경력",
+  "employment_type": "정규직",
+  "status": "접수마감",
+  "open": false,
+  "cats": [
+   "card"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "인천광역시",
+    "sigungu": "서해구"
+   }
+  ],
+  "posted": "2026-10-21T00:00",
+  "via": "사람인"
  },
  {
   "b": "krafton",
@@ -2656,8 +2756,8 @@
   "end_at": "2026-12-31T23:59",
   "career_type": "경력",
   "employment_type": null,
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -2676,8 +2776,8 @@
   "end_at": "2026-12-31T23:59",
   "career_type": "경력",
   "employment_type": "정규/계약",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -2701,8 +2801,8 @@
   "end_at": "2026-12-31T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -3445,8 +3545,8 @@
   "end_at": "2026-12-31T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -3474,8 +3574,8 @@
   "end_at": "2026-12-31T23:59",
   "career_type": "경력",
   "employment_type": "정규",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
@@ -3736,8 +3836,8 @@
   "end_at": "2026-12-31T23:00",
   "career_type": "신입/경력",
   "employment_type": "상시",
-  "status": "접수중",
-  "open": true,
+  "status": "접수마감",
+  "open": false,
   "cats": [
    "ai"
   ],
