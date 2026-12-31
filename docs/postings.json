@@ -1,5 +1,32 @@
 [
  {
+  "b": "lg",
+  "id": "lg:1002524",
+  "company": "LG CNS",
+  "title": "[LG CNS] Robotics 분야 모집(경력)",
+  "url": "https://careers.lg.com/apply/detail?id=1002524",
+  "start_at": "2027-01-01T06:00",
+  "end_at": "2027-01-31T18:00",
+  "career_type": "경력",
+  "employment_type": "수시",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [
+   "Physical AI Scientist"
+  ],
+  "regions": [
+   {
+    "sido": "서울특별시",
+    "sigungu": null
+   }
+  ],
+  "posted": "2027-01-01T06:00",
+  "via": ""
+ },
+ {
   "b": "sk",
   "id": "sk:R262838",
   "company": "SK텔레콤",
