@@ -3849,56 +3849,6 @@
   "via": ""
  },
  {
-  "b": "sk",
-  "id": "sk:R262417",
-  "company": "SK주식회사(AX)",
-  "title": "AI 기반 차세대 통신 BSS/OSS(NOVA) 응용개발 분야 전문가 영입",
-  "url": "https://www.skcareers.com/Recruit/Detail/R262417",
-  "start_at": "2026-11-04T00:00",
-  "end_at": "2026-12-25T23:59",
-  "career_type": "경력",
-  "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "서울특별시",
-    "sigungu": "중구"
-   }
-  ],
-  "posted": "2026-11-04T00:00",
-  "via": ""
- },
- {
-  "b": "sk",
-  "id": "sk:R262415",
-  "company": "SK주식회사(AX)",
-  "title": "제조 AI · Data 분야 [Data Engineer / DevOps(k8s)] 전문가 영입",
-  "url": "https://www.skcareers.com/Recruit/Detail/R262415",
-  "start_at": "2026-11-04T00:00",
-  "end_at": "2026-12-25T23:59",
-  "career_type": "경력",
-  "employment_type": "정규",
-  "status": "접수마감",
-  "open": false,
-  "cats": [
-   "ai"
-  ],
-  "roles": [],
-  "regions": [
-   {
-    "sido": "경기도",
-    "sigungu": "성남시"
-   }
-  ],
-  "posted": "2026-11-04T00:00",
-  "via": ""
- },
- {
   "b": "lg",
   "id": "lg:1000409",
   "company": "LG CNS",
