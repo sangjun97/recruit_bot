@@ -1,6 +1,31 @@
 [
  {
   "b": "lg",
+  "id": "lg:1002049",
+  "company": "LG CNS",
+  "title": "[LG CNS] 제조AX사업 사업개발영역 모집(경력)",
+  "url": "https://careers.lg.com/apply/detail?id=1002049",
+  "start_at": "2027-01-01T09:00",
+  "end_at": "2027-02-28T18:00",
+  "career_type": "경력",
+  "employment_type": "수시",
+  "status": "접수중",
+  "open": true,
+  "cats": [
+   "ai"
+  ],
+  "roles": [],
+  "regions": [
+   {
+    "sido": "경기도",
+    "sigungu": "파주시"
+   }
+  ],
+  "posted": "2027-01-01T09:00",
+  "via": ""
+ },
+ {
+  "b": "lg",
   "id": "lg:1002524",
   "company": "LG CNS",
   "title": "[LG CNS] Robotics 분야 모집(경력)",
@@ -381,7 +406,7 @@
   "company": "신한카드",
   "title": "[신한카드] 발급실-발급,검수, 봉입,분류",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55890039",
-  "start_at": "2026-12-22T00:00",
+  "start_at": "2026-12-21T00:00",
   "end_at": "2027-01-20T23:59",
   "career_type": "신입/경력",
   "employment_type": "계약직",
@@ -397,7 +422,7 @@
     "sigungu": "동작구"
    }
   ],
-  "posted": "2026-12-22T00:00",
+  "posted": "2026-12-21T00:00",
   "via": "사람인"
  },
  {
@@ -630,7 +655,7 @@
   "company": "신한카드",
   "title": "[신한카드] 임원 업무지원(비서) 계약직 채용",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865144",
-  "start_at": "2026-12-18T00:00",
+  "start_at": "2026-12-17T00:00",
   "end_at": "2027-12-24T23:59",
   "career_type": "신입/경력",
   "employment_type": "계약직",
@@ -646,7 +671,7 @@
     "sigungu": "중구"
    }
   ],
-  "posted": "2026-12-18T00:00",
+  "posted": "2026-12-17T00:00",
   "via": "사람인"
  },
  {
@@ -1854,7 +1879,7 @@
   "company": "신한카드",
   "title": "[신한카드] 발급실- 공카드,봉입 업무",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55466891",
-  "start_at": "2026-11-04T00:00",
+  "start_at": "2026-11-03T00:00",
   "end_at": "2027-11-23T23:59",
   "career_type": "신입/경력",
   "employment_type": "계약직",
@@ -1870,7 +1895,7 @@
     "sigungu": "동작구"
    }
   ],
-  "posted": "2026-11-04T00:00",
+  "posted": "2026-11-03T00:00",
   "via": "사람인"
  },
  {
@@ -1879,7 +1904,7 @@
   "company": "신한카드",
   "title": "신한카드 외국인 고객 전담 신용카드 모집",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55234532",
-  "start_at": "2026-10-09T00:00",
+  "start_at": "2026-10-08T00:00",
   "end_at": "2027-12-07T23:59",
   "career_type": "신입/경력",
   "employment_type": "위촉직",
@@ -1895,7 +1920,7 @@
     "sigungu": "중구"
    }
   ],
-  "posted": "2026-10-09T00:00",
+  "posted": "2026-10-08T00:00",
   "via": "사람인"
  },
  {
